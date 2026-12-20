@@ -1,0 +1,35 @@
+{
+  "name": "Камчатский край",
+  "region_code": "41",
+  "trudvsem_code": "4100000000000",
+  "superjob_code": 30,
+  "iso": "RU-KAM",
+  "osm_relation": 151233,
+  "pbf": "data/osm/raw/kamchatka_krai.pbf",
+  "source": "https://geo2day.com/russia/far_eastern_federal_district/kamchatka_krai.pbf",
+  "rules": {
+    "amenity": {
+      "bank": "finance", "atm": "finance", "bureau_de_change": "finance",
+      "marketplace": "retail", "restaurant": "food", "cafe": "food", "fast_food": "food",
+      "hospital": "health", "clinic": "health", "doctors": "health", "pharmacy": "health",
+      "school": "education", "kindergarten": "education", "college": "education", "university": "education",
+      "ferry_terminal": "transport"
+    },
+    "shop": {
+      "supermarket": "retail", "convenience": "retail", "grocery": "retail", "mall": "retail",
+      "general": "retail", "seafood": "retail", "hairdresser": "services", "beauty": "services",
+      "laundry": "services", "dry_cleaning": "services"
+    },
+    "tourism": {
+      "hotel": "tourism", "hostel": "tourism", "guest_house": "tourism",
+      "camp_site": "tourism", "chalet": "tourism", "information": "tourism"
+    },
+    "man_made": {"works": "industry", "pier": "transport", "quay": "transport"},
+    "industrial": {"fish_processing": "fish", "aquaculture": "fish", "warehouse": "logistics"},
+    "landuse": {"aquaculture": "fish", "quarry": "industry", "industrial": "industrial_land"},
+    "harbour": {"yes": "transport"},
+    "power": {"plant": "energy", "substation": "energy"},
+    "building": {"warehouse": "logistics"},
+    "office": {"travel_agent": "tourism"}
+  }
+}

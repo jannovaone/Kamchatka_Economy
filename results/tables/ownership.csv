@@ -1,0 +1,79 @@
+﻿region,indicator,dimension,year,value,unit,raw_value,table,pdf_page,printed_page,column,source,value_status
+Камчатский край,ownership_organizations,total,2024,8858.0,ед.,8 858,12.4,492,491,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_organizations,state,2024,540.0,ед.,540,12.4,492,491,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_organizations,municipal,2024,697.0,ед.,697,12.4,492,491,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_organizations,private,2024,7037.0,ед.,7 037,12.4,492,491,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_organizations,public_religious,2024,475.0,ед.,475,12.4,492,491,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_organizations,foreign,2024,34.0,ед.,34,12.4,492,491,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_organizations,joint,2024,23.0,ед.,23,12.4,492,491,7,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_organizations,other_incl_mixed,2024,52.0,ед.,52,12.4,492,491,8,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_turnover,total,2024,424.7,млрд руб.,"424,7",12.7,500,499,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_turnover,state,2024,14.8,млрд руб.,"14,8",12.7,500,499,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_turnover,municipal,2024,5.4,млрд руб.,"5,4",12.7,500,499,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_turnover,private,2024,392.6,млрд руб.,"392,6",12.7,500,499,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_turnover,public_religious,2024,,млрд руб.,–,12.7,500,499,5,Region_Pokaz_2025.pdf,phenomenon_absent
+Камчатский край,ownership_turnover,mixed_russian,2024,11.8,млрд руб.,"11,8",12.7,500,499,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_turnover,foreign_joint,2024,,млрд руб.,–,12.7,500,499,7,Region_Pokaz_2025.pdf,phenomenon_absent
+Камчатский край,ownership_employees,total,2010,126.1,тыс. человек,"126,1",3.7,135,134,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,state,2010,47.4,тыс. человек,"47,4",3.7,135,134,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,municipal,2010,28.6,тыс. человек,"28,6",3.7,135,134,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,private,2010,45.4,тыс. человек,"45,4",3.7,135,134,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,public_religious,2010,0.2,тыс. человек,"0,2",3.7,135,134,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,mixed_russian,2010,3.1,тыс. человек,"3,1",3.7,135,134,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,foreign_joint,2010,1.5,тыс. человек,"1,5",3.7,135,134,7,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,total,2020,123.1,тыс. человек,"123,1",3.7,135,134,8,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,state,2020,46.9,тыс. человек,"46,9",3.7,135,134,9,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,municipal,2020,18.8,тыс. человек,"18,8",3.7,135,134,10,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,private,2020,53.0,тыс. человек,"53,0",3.7,135,134,11,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,public_religious,2020,0.1,тыс. человек,"0,1",3.7,135,134,12,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,mixed_russian,2020,2.8,тыс. человек,"2,8",3.7,135,134,13,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,foreign_joint,2020,1.3,тыс. человек,"1,3",3.7,135,134,14,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,total,2023,119.4,тыс. человек,"119,4",3.7,136,135,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,state,2023,45.1,тыс. человек,"45,1",3.7,136,135,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,municipal,2023,18.3,тыс. человек,"18,3",3.7,136,135,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,private,2023,52.4,тыс. человек,"52,4",3.7,136,135,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,public_religious,2023,0.2,тыс. человек,"0,2",3.7,136,135,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,mixed_russian,2023,2.2,тыс. человек,"2,2",3.7,136,135,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,foreign_joint,2023,1.2,тыс. человек,"1,2",3.7,136,135,7,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,total,2024,117.7,тыс. человек,"117,7",3.7,136,135,8,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,state,2024,44.7,тыс. человек,"44,7",3.7,136,135,9,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,municipal,2024,18.1,тыс. человек,"18,1",3.7,136,135,10,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,private,2024,51.6,тыс. человек,"51,6",3.7,136,135,11,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,public_religious,2024,0.2,тыс. человек,"0,2",3.7,136,135,12,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,mixed_russian,2024,2.2,тыс. человек,"2,2",3.7,136,135,13,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees,foreign_joint,2024,1.0,тыс. человек,"1,0",3.7,136,135,14,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,total,2010,100.0,%,100,3.7,139,138,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,state,2010,37.6,%,"37,6",3.7,139,138,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,municipal,2010,22.7,%,"22,7",3.7,139,138,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,private,2010,36.0,%,"36,0",3.7,139,138,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,public_religious,2010,0.1,%,"0,1",3.7,139,138,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,mixed_russian,2010,2.4,%,"2,4",3.7,139,138,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,foreign_joint,2010,1.2,%,"1,2",3.7,139,138,7,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,total,2020,100.0,%,100,3.7,139,138,8,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,state,2020,38.1,%,"38,1",3.7,139,138,9,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,municipal,2020,15.3,%,"15,3",3.7,139,138,10,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,private,2020,43.1,%,"43,1",3.7,139,138,11,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,public_religious,2020,0.1,%,"0,1",3.7,139,138,12,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,mixed_russian,2020,2.3,%,"2,3",3.7,139,138,13,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,foreign_joint,2020,1.1,%,"1,1",3.7,139,138,14,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,total,2023,100.0,%,100,3.7,140,139,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,state,2023,37.8,%,"37,8",3.7,140,139,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,municipal,2023,15.3,%,"15,3",3.7,140,139,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,private,2023,43.9,%,"43,9",3.7,140,139,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,public_religious,2023,0.1,%,"0,1",3.7,140,139,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,mixed_russian,2023,1.9,%,"1,9",3.7,140,139,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,foreign_joint,2023,1.0,%,"1,0",3.7,140,139,7,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,total,2024,100.0,%,100,3.7,140,139,8,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,state,2024,37.9,%,"37,9",3.7,140,139,9,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,municipal,2024,15.4,%,"15,4",3.7,140,139,10,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,private,2024,43.8,%,"43,8",3.7,140,139,11,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,public_religious,2024,0.2,%,"0,2",3.7,140,139,12,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,mixed_russian,2024,1.9,%,"1,9",3.7,140,139,13,Region_Pokaz_2025.pdf,observed
+Камчатский край,ownership_employees_share,foreign_joint,2024,0.8,%,"0,8",3.7,140,139,14,Region_Pokaz_2025.pdf,observed
+Камчатский край,investment_ownership_share,russian_total,2024,97.8,%,"97,8",10.5,460,459,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,investment_ownership_share,state,2024,19.4,%,"19,4",10.5,460,459,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,investment_ownership_share,municipal,2024,2.2,%,"2,2",10.5,460,459,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,investment_ownership_share,private,2024,74.9,%,"74,9",10.5,460,459,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,investment_ownership_share,mixed_russian,2024,1.3,%,"1,3",10.5,460,459,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,investment_ownership_share,foreign,2024,0.0,%,"0,0",10.5,460,459,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,investment_ownership_share,joint,2024,2.2,%,"2,2",10.5,460,459,7,Region_Pokaz_2025.pdf,observed

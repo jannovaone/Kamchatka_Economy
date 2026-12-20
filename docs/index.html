@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8f6">
+  <meta name="description" content="Результаты исследования Камчатского края: муниципальная карта, рынок труда, финансы, отрасли экономики и методика расчёта.">
+  <title>Экономика Камчатского края</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top"><img src="icon.svg" width="36" height="36" alt=""> <span>Атлас Камчатки</span></a>
+      <nav aria-label="Разделы сайта">
+        <a href="#territories">Территории</a>
+        <a href="#economy">Экономика</a>
+        <a href="#method">Данные и методика</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="shell hero" id="top" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="mark"></span> Региональное исследование</p>
+        <h1 id="page-title">Экономика<br>Камчатского края</h1>
+        <p class="hero-lead">Рынок труда, финансы, торговля и услуги в разрезе территорий. Изучите результаты на карте и сопоставьте их с региональными показателями.</p>
+        <div class="actions">
+          <a class="button primary" href="#territories">Открыть карту</a>
+          <a class="button secondary" href="#economy">Смотреть графики</a>
+        </div>
+        <div class="hero-meta">Статистика 2010–2025 <span aria-hidden="true">·</span> Снимки вакансий и OSM — декабрь 2026</div>
+      </div>
+      <figure class="hero-map">
+        <div class="hero-map-title"><span>ДАЛЬНИЙ ВОСТОК</span><strong>Камчатский край</strong></div>
+        <svg id="hero-geometry" viewBox="0 0 640 590" role="img" aria-label="Карта муниципальных территорий Камчатского края с выделенной южной группой"></svg>
+        <figcaption><span class="key-dot amber"></span> Три южные территории <span class="hero-map-count">14 территорий в исследовании</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="shell stat-strip" aria-label="Ключевые показатели">
+      <article><span>Валовой региональный продукт</span><strong id="headline-grp">440,1 млрд ₽</strong><small>2023 · в текущих ценах</small></article>
+      <article><span>Население края</span><strong id="headline-population">288,9 тыс.</strong><small>На конец 2023 года</small></article>
+      <article><span>Объявления о вакансиях</span><strong id="headline-ads">2 541</strong><small>«Работа России» · после отбора</small></article>
+      <article><span>Объекты на карте</span><strong id="headline-osm">2 958</strong><small>OSM · выбранные категории</small></article>
+    </section>
+
+    <section class="section shell" id="territories">
+      <div class="section-head">
+        <div><p class="eyebrow">Пространственный анализ</p><h2>Различия между территориями</h2></div>
+        <p>Выберите показатель и территорию на карте, в списке или в таблице.</p>
+      </div>
+      <div class="panel map-panel">
+        <div class="toolbar">
+          <div class="segments" role="group" aria-label="Показатель карты" id="map-metrics">
+            <button type="button" data-map="ads" aria-pressed="true">Вакансии</button>
+            <button type="button" data-map="population" aria-pressed="false">Население</button>
+            <button type="button" data-map="retailRate" aria-pressed="false">Торговля</button>
+            <button type="button" data-map="healthRate" aria-pressed="false">Медицина</button>
+          </div>
+          <label class="picker"><span class="sr-only">Муниципальная территория</span><select id="district-select"></select></label>
+        </div>
+        <div class="map-body">
+          <div class="map-canvas">
+            <svg id="municipal-map" viewBox="0 0 640 590" role="group" aria-label="Интерактивная карта 14 муниципальных территорий"></svg>
+            <div class="map-legend"><span id="legend-title"></span><span class="gradient"></span><span class="spread"><span>0</span><span id="legend-max"></span></span></div>
+          </div>
+          <aside class="district-info" aria-live="polite">
+            <p class="eyebrow">Выбранная территория</p>
+            <h3 id="district-name">Петропавловск-Камчатский</h3>
+            <div class="district-highlight"><span id="district-metric-label"></span><strong id="district-metric-value"></strong><small id="district-metric-period"></small></div>
+            <dl class="facts" id="district-facts"></dl>
+            <p class="annotation" id="district-note"></p>
+          </aside>
+        </div>
+        <details class="inline-details">
+          <summary>Таблица всех территорий</summary>
+          <div class="scroll-table"><table><thead><tr><th scope="col">Территория</th><th scope="col" id="rank-title">Объявления</th></tr></thead><tbody id="rank-rows"></tbody></table></div>
+        </details>
+      </div>
+
+      <div class="territory-insights">
+        <article class="panel insight"><p class="eyebrow">Петропавловск-Камчатский, Елизовский район и Вилючинск</p><h3>Концентрация на юге</h3><div id="south-bars" class="bars"></div><p class="annotation">Для каждого ряда свой знаменатель. Население — оценка 2025 года. В инфраструктуре исключены населённые пункты и промышленные земли.</p></article>
+        <article class="panel insight"><p class="eyebrow">174 населённых пункта</p><h3>Расстояние до услуг</h3><div id="access-bars" class="bars"></div><p class="annotation">Медиана расстояний по геодезической до ближайшей учтённой точки. Расчёт не учитывает дороги и время в пути.</p></article>
+      </div>
+    </section>
+
+    <section class="section shell" id="economy">
+      <div class="section-head">
+        <div><p class="eyebrow">Региональные показатели</p><h2>Экономика в цифрах</h2></div>
+        <p>У каждого показателя есть период, единица измерения и источник.</p>
+      </div>
+      <div class="segments economy-switch" role="group" aria-label="Раздел экономики" id="economy-tabs">
+        <button type="button" data-economy="overview" aria-pressed="true">Обзор</button>
+        <button type="button" data-economy="labor" aria-pressed="false">Рынок труда</button>
+        <button type="button" data-economy="finance" aria-pressed="false">Финансы</button>
+        <button type="button" data-economy="trade" aria-pressed="false">Товары и услуги</button>
+        <button type="button" data-economy="sectors" aria-pressed="false">Отрасли</button>
+      </div>
+      <section id="economy-content" class="panel report-panel" aria-live="polite"></section>
+    </section>
+
+    <section class="section shell" id="method">
+      <div class="section-head">
+        <div><p class="eyebrow">Воспроизводимость</p><h2>Как получены результаты</h2></div>
+        <p>Набор объединяет официальную статистику, объявления, геометрию OSM и контрольные реестры.</p>
+      </div>
+      <div class="method-grid">
+        <article class="panel method-card"><span class="method-tag">РОССТАТ</span><h3>От PDF к числу</h3><p>Парсер находит строку Камчатского края и проверяет число колонок. Для каждого значения сохраняются год, единица, номер таблицы и страница PDF. Прочерки остаются пропусками.</p></article>
+        <article class="panel method-card"><span class="method-tag">РАБОТА РОССИИ</span><h3>Отбор объявлений</h3><p>Исходный снимок содержит 2 657 записей. Анализ использует 2 541 объявление после отбора по координатам и признаку в названии. Количество заявленных мест считается отдельно.</p></article>
+        <article class="panel method-card"><span class="method-tag">OPENSTREETMAP</span><h3>Проверка географии</h3><p>Снимок Geofabrik проверен по MD5. После отбора по тегам и границе края <strong id="assigned-count">2 867</strong> объектов получили однозначную муниципальную привязку. Для <strong id="unassigned-count">91</strong> её не удалось установить.</p></article>
+        <article class="panel method-card"><span class="method-tag">SQLITE И РЕЕСТРЫ</span><h3>Связи между записями</h3><p>Объявления, организации и площадки хранятся отдельно. ИНН связывает юридическую запись, а совпадение названия и близость координат дают кандидата для адресной сверки.</p></article>
+      </div>
+      <div class="panel downloads">
+        <div><h3>Таблицы для проверки</h3><p>Агрегаты по муниципалитетам и значения статистики с номерами таблиц и страниц.</p></div>
+        <div class="actions"><a class="button secondary" href="municipalities.csv" download>Муниципалитеты · CSV</a><a class="button secondary" href="regional-indicators.csv" download>Статистика · CSV</a></div>
+      </div>
+      <div class="source-grid">
+        <div><h3>Происхождение данных</h3><p>Росстат, сборник «Регионы России» 2025 года. Камчатстат, Банк России, «Работа России», Geofabrik и OpenStreetMap. Оценка муниципального населения получена из справочника «Мой город» и округлена до 10 человек.</p></div>
+        <div><h3>Границы интерпретации</h3><p>Даты источников различаются. Охват OSM и портала вакансий неполон. Координаты объявлений требуют адресной сверки. Официальный муниципальный бюллетень в расчёт не вошёл.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><span>Экономический разбор Камчатского края</span><a href="https://www.openstreetmap.org/copyright">Границы © OpenStreetMap contributors, ODbL</a><a href="#top">К началу</a></div></footer>
+  <noscript><div class="shell"><p>Для интерактивных карт и графиков включите JavaScript. Таблицы CSV доступны в разделе «Данные и методика».</p></div></noscript>
+</body>
+</html>

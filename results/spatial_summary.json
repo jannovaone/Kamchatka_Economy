@@ -1,0 +1,13 @@
+{
+  "infrastructure_features": 2374,
+  "south_features": 1704,
+  "south_share": 0.7177759056444819,
+  "south_definition": "Петропавловск-Камчатский, Елизовский район, Вилючинск",
+  "fish_candidates": 5,
+  "vacancy_spatial_status": {
+    "inside_unique": 2558,
+    "worksite_review": 98,
+    "coordinate_missing_or_invalid": 37,
+    "outside_polygon": 4
+  }
+}

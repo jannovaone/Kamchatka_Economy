@@ -1,0 +1,53 @@
+﻿region,indicator,dimension,year,value,unit,raw_value,table,pdf_page,printed_page,column,source,value_status
+Камчатский край,fish_catch,,2016,1124769.0,тонн,1 124 769,14.41,692,691,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_catch,,2022,1457056.0,тонн,1 457 056,14.41,692,691,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_catch,,2023,1864229.0,тонн,1 864 229,14.41,692,691,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_catch,,2024,1518516.0,тонн,1 518 516,14.41,692,691,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_organizations,fishing,2010,962.0,ед.,962,14.39,683,682,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_organizations,fishing,2015,777.0,ед.,777,14.39,683,682,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_organizations,fishing,2020,641.0,ед.,641,14.39,683,682,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_organizations,fishing,2022,597.0,ед.,597,14.39,683,682,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_organizations,fishing,2023,566.0,ед.,566,14.39,683,682,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_organizations,fishing,2024,555.0,ед.,555,14.39,683,682,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_organizations,aquaculture,2010,15.0,ед.,15,14.39,683,682,7,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_organizations,aquaculture,2015,12.0,ед.,12,14.39,683,682,8,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_organizations,aquaculture,2020,9.0,ед.,9,14.39,683,682,9,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_organizations,aquaculture,2022,7.0,ед.,7,14.39,683,682,10,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_organizations,aquaculture,2023,8.0,ед.,8,14.39,683,682,11,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_organizations,aquaculture,2024,8.0,ед.,8,14.39,683,682,12,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_employees,fishing,2010,4354.0,человек,4 354,14.39,685,684,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_employees,fishing,2015,1620.0,человек,1 620,14.39,685,684,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_employees,fishing,2020,11377.0,человек,11 377,14.39,685,684,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_employees,fishing,2022,12473.0,человек,12 473,14.39,685,684,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_employees,fishing,2023,12560.0,человек,12 560,14.39,685,684,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_employees,fishing,2024,12381.0,человек,12 381,14.39,685,684,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_employees,aquaculture,2010,116.0,человек,116,14.39,685,684,7,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_employees,aquaculture,2015,84.0,человек,84,14.39,685,684,8,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_employees,aquaculture,2020,257.0,человек,257,14.39,685,684,9,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_employees,aquaculture,2022,171.0,человек,171,14.39,685,684,10,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_employees,aquaculture,2023,145.0,человек,145,14.39,685,684,11,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_employees,aquaculture,2024,131.0,человек,131,14.39,685,684,12,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_profit,fishing,2010,2101.0,млн руб.,2 101,14.39,687,686,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_profit,fishing,2015,8587.0,млн руб.,8 587,14.39,687,686,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_profit,fishing,2020,16311.0,млн руб.,16 311,14.39,687,686,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_profit,fishing,2022,17636.0,млн руб.,17 636,14.39,687,686,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_profit,fishing,2023,18322.0,млн руб.,18 322,14.39,687,686,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_profit,fishing,2024,1932.0,млн руб.,1 932,14.39,687,686,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_profit,aquaculture,2010,,млн руб.,–,14.39,687,686,7,Region_Pokaz_2025.pdf,phenomenon_absent
+Камчатский край,fish_profit,aquaculture,2015,,млн руб.,–,14.39,687,686,8,Region_Pokaz_2025.pdf,phenomenon_absent
+Камчатский край,fish_profit,aquaculture,2020,,млн руб.,–,14.39,687,686,9,Region_Pokaz_2025.pdf,phenomenon_absent
+Камчатский край,fish_profit,aquaculture,2022,,млн руб.,–,14.39,687,686,10,Region_Pokaz_2025.pdf,phenomenon_absent
+Камчатский край,fish_profit,aquaculture,2023,,млн руб.,–,14.39,687,686,11,Region_Pokaz_2025.pdf,phenomenon_absent
+Камчатский край,fish_profit,aquaculture,2024,,млн руб.,–,14.39,687,686,12,Region_Pokaz_2025.pdf,phenomenon_absent
+Камчатский край,fish_loss_share,fishing,2010,39.1,%,"39,1",14.39,689,688,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_loss_share,fishing,2015,31.2,%,"31,2",14.39,689,688,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_loss_share,fishing,2020,16.3,%,"16,3",14.39,689,688,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_loss_share,fishing,2022,28.6,%,"28,6",14.39,689,688,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_loss_share,fishing,2023,34.0,%,"34,0",14.39,689,688,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_loss_share,fishing,2024,42.4,%,"42,4",14.39,689,688,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_loss_share,aquaculture,2010,,%,–,14.39,689,688,7,Region_Pokaz_2025.pdf,phenomenon_absent
+Камчатский край,fish_loss_share,aquaculture,2015,,%,–,14.39,689,688,8,Region_Pokaz_2025.pdf,phenomenon_absent
+Камчатский край,fish_loss_share,aquaculture,2020,,%,–,14.39,689,688,9,Region_Pokaz_2025.pdf,phenomenon_absent
+Камчатский край,fish_loss_share,aquaculture,2022,,%,–,14.39,689,688,10,Region_Pokaz_2025.pdf,phenomenon_absent
+Камчатский край,fish_loss_share,aquaculture,2023,,%,–,14.39,689,688,11,Region_Pokaz_2025.pdf,phenomenon_absent
+Камчатский край,fish_loss_share,aquaculture,2024,,%,–,14.39,689,688,12,Region_Pokaz_2025.pdf,phenomenon_absent

@@ -1,0 +1,41 @@
+{
+  "input": "kamchatka_krai.pbf",
+  "source": "https://geo2day.com/russia/far_eastern_federal_district/kamchatka_krai.pbf",
+  "sha256": "fa99bbf125394876fe0912916c373b63bcddb2e79c95078bdba8a31876101b3f",
+  "snapshot_utc": null,
+  "region_bounds": [
+    155.2152426,
+    50.6856373,
+    174.5188093,
+    64.9386341
+  ],
+  "municipal_candidates": 14,
+  "exported": 2958,
+  "categories": {
+    "settlement": 174,
+    "food": 257,
+    "health": 208,
+    "retail": 569,
+    "education": 240,
+    "finance": 139,
+    "energy": 137,
+    "tourism": 452,
+    "services": 72,
+    "transport": 133,
+    "industry": 63,
+    "industrial_land": 410,
+    "logistics": 104
+  },
+  "municipality_coverage": {
+    "unique": 2867,
+    "missing": 91
+  },
+  "events": {
+    "region_from_api": 1,
+    "nodes_seen": 6484641,
+    "municipality_unique": 4264,
+    "municipality_missing": 92,
+    "ways_seen": 175143,
+    "areas_seen": 118532
+  }
+}

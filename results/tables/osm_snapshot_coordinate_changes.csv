@@ -1,0 +1,3 @@
+﻿osm_type,osm_id,category_geofabrik,coordinate_method_geo2day,coordinate_method_geofabrik,offset_m
+way,394256282,food,point_on_surface,line_midpoint,2.519155409358436
+way,412717040,industrial_land,point_on_surface,line_midpoint,447.25470302697937

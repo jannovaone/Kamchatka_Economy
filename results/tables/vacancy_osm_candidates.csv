@@ -1,0 +1,47 @@
+﻿source,id,employer,inn,osm_type,osm_id,osm_category,distance_m,evidence,confidence,status
+trud,69b817a8-f7e1-11f0-ba7d-9959eb3311ba,"ООО ""ФАРМА-ЕЛИЗОВО""",4105026652,node,7213201185,health,121.9,normalized_employer:name,candidate,review_identity_and_site
+trud,c79c0038-f7e0-11f0-a027-0dd543315e5a,"ООО ""ФАРМА-ЕЛИЗОВО""",4105026652,node,7213201185,health,21.5,normalized_employer:name,candidate,review_identity_and_site
+trud,653d7a4c-c2ab-11f1-9dff-97d306130813,БАНК ВТБ (ПАО),7702070139,node,2159395788,finance,13.3,normalized_employer:operator,candidate,review_identity_and_site
+trud,ca319318-f299-11f0-a027-0dd543315e5a,БАНК ВТБ (ПАО),7702070139,node,2159395788,finance,13.3,normalized_employer:operator,candidate,review_identity_and_site
+trud,8cb1ca00-c5cf-11f1-aa68-7523fb122f6d,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,36d51648-c5d0-11f1-aa68-7523fb122f6d,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,0230dbc0-c5cd-11f1-9dff-97d306130813,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,7a84c4a8-8c80-11f1-9699-4f4591bc4f3e,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,6578eec8-84b4-11f1-ae5d-9f41f4fa76e3,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,ec4a2790-8c6e-11f1-aeca-c9464de5d4ac,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,ccd4b080-8c71-11f1-aeca-c9464de5d4ac,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,5c605b78-8ef0-11f1-b546-0def9408a49f,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,0cb75c90-8ca2-11f1-b30a-b76653c82188,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,87b53ed8-8c84-11f1-bb45-4b2af1e5c9cb,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,322c7778-8c85-11f1-bb45-4b2af1e5c9cb,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,88370e82-8c83-11f1-9699-4f4591bc4f3e,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,b6f6e108-8c6e-11f1-9699-4f4591bc4f3e,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,b828c5c8-8c78-11f1-bb45-4b2af1e5c9cb,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,e6be8418-84ad-11f1-be40-f90a836cd168,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,8a7eb258-8c74-11f1-aeca-c9464de5d4ac,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,65f81758-8cab-11f1-b30a-b76653c82188,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,2ce4cb88-84a8-11f1-85a9-11a640c6657d,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,62001558-84ac-11f1-ae5d-9f41f4fa76e3,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,449bcdc8-8ef1-11f1-a766-b14aca3e6547,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,3cfa7b28-8c8a-11f1-b30a-b76653c82188,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,c501a918-8c87-11f1-aeca-c9464de5d4ac,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,89a13388-8c88-11f1-b30a-b76653c82188,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,8db3b288-8ecd-11f1-b546-0def9408a49f,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,d9b48178-b79d-11f1-8936-155fc3dbaa44,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,ba467ebe-818d-11f1-9bb3-0ddf1d24e504,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,8dbb53d8-8c81-11f1-bb45-4b2af1e5c9cb,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,2db94968-8c86-11f1-9699-4f4591bc4f3e,"ГБУЗ КК ""ПЕТРОПАВЛОВСК-КАМЧАТСКАЯ ГОРОДСКАЯ БОЛЬНИЦА № 2""",4101068210,relation,10746684,health,47.1,normalized_employer:name,candidate,review_identity_and_site
+trud,e67576b8-315e-11f0-a0a4-e7d0d2cf29b1,"АО ""АКРОС""",4101013772,relation,6886081,transport,233.6,normalized_employer:name,candidate,review_identity_and_site
+trud,2d8da0d0-0c66-11f1-8053-7d02f7782fc0,"АО ""АКРОС""",4101013772,relation,6886081,transport,233.6,normalized_employer:name,candidate,review_identity_and_site
+trud,fda6e714-0c65-11f1-babf-a582caf9364c,"АО ""АКРОС""",4101013772,relation,6886081,transport,233.6,normalized_employer:name,candidate,review_identity_and_site
+trud,19f5f938-ee9e-11f1-8420-27fff18e700c,"МБОУ ""ОСНОВНАЯ ШКОЛА № 5""",4100014276,relation,10841250,education,30.6,normalized_employer:name,candidate,review_identity_and_site
+trud,1c676f3b-c75e-11f1-9a33-81fa0fc133be,"МБОУ ""ОСНОВНАЯ ШКОЛА № 5""",4100014276,relation,10841250,education,30.6,normalized_employer:name,candidate,review_identity_and_site
+trud,a20f07f8-079d-11f1-b61c-b780d0024235,"МБОУ ""ОСНОВНАЯ ШКОЛА № 5""",4100014276,relation,10841250,education,30.6,normalized_employer:name,candidate,review_identity_and_site
+trud,f315ac98-41c6-11f1-b3e4-cf3ddcab603c,"ПАО ""КАМЧАТСКЭНЕРГО""",4100000668,way,783216612,energy,214.9,normalized_employer:operator,candidate,review_identity_and_site
+trud,33f7dfc8-de62-11f1-89c5-bd417410d521,"ПАО ""КАМЧАТСКЭНЕРГО""",4100000668,way,783216612,energy,214.9,normalized_employer:operator,candidate,review_identity_and_site
+trud,dd97cb38-de62-11f1-89c5-bd417410d521,"ПАО ""КАМЧАТСКЭНЕРГО""",4100000668,way,783216612,energy,214.9,normalized_employer:operator,candidate,review_identity_and_site
+trud,3c4cf868-de60-11f1-8f75-1b460638d8af,"ПАО ""КАМЧАТСКЭНЕРГО""",4100000668,way,783216612,energy,214.9,normalized_employer:operator,candidate,review_identity_and_site
+trud,ac031aa0-de5f-11f1-8798-75bc1c1c1094,"ПАО ""КАМЧАТСКЭНЕРГО""",4100000668,way,783216612,energy,214.9,normalized_employer:operator,candidate,review_identity_and_site
+trud,1151d878-4253-11ef-9cce-cb26dff57dd7,"ПАО СКБ ПРИМОРЬЯ ""ПРИМСОЦБАНК""",2539013067,node,10697371892,finance,20.0,normalized_employer:operator,candidate,review_identity_and_site
+trud,71d16ce0-d182-11f1-9d45-47ce8fe2ee50,"ПАО СКБ ПРИМОРЬЯ ""ПРИМСОЦБАНК""",2539013067,node,10697371892,finance,20.0,normalized_employer:operator,candidate,review_identity_and_site
+trud,1722f20b-c69c-11f1-9dff-97d306130813,"МБОУ ""СРЕДНЯЯ ШКОЛА №34""",4100004856,way,450278169,education,33.5,normalized_employer:name,candidate,review_identity_and_site

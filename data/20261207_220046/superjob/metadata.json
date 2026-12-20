@@ -1,0 +1,13 @@
+{
+  "source": "superjob",
+  "collected_at": "2026-12-07T22:00:46.949340+00:00",
+  "status": "partial",
+  "region": "Камчатский край",
+  "region_code": 30,
+  "reported_total": 42,
+  "last_reported_total": 42,
+  "collected": 40,
+  "coverage_estimate": 0.9523809523809523,
+  "more": false,
+  "error": null
+}

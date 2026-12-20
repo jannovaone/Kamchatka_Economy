@@ -1,0 +1,15 @@
+{
+  "cbr": {
+    "head_offices": 0,
+    "branches": 3,
+    "additional_offices": 61,
+    "total_units": 64,
+    "organizations_present": 12,
+    "organizations_with_inn": 12,
+    "vacancy_employer_inn_matches": 7
+  },
+  "fns": {
+    "2025-11-10": 15625,
+    "2026-11-10": 15676
+  }
+}

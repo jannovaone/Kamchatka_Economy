@@ -1,0 +1,37 @@
+﻿region,indicator,dimension,year,value,unit,raw_value,table,pdf_page,printed_page,column,source,value_status
+Камчатский край,accommodation_count,,2010,54.0,ед.,54,7.8,402,401,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_count,,2015,70.0,ед.,70,7.8,402,401,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_count,,2020,100.0,ед.,100,7.8,402,401,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_count,,2022,113.0,ед.,113,7.8,402,401,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_count,,2023,111.0,ед.,111,7.8,402,401,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_count,,2024,126.0,ед.,126,7.8,402,401,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_guests,,2010,105.0,тыс. человек,105,7.8,402,401,7,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_guests,,2015,133.0,тыс. человек,133,7.8,402,401,8,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_guests,,2020,117.0,тыс. человек,117,7.8,402,401,9,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_guests,,2022,180.0,тыс. человек,180,7.8,402,401,10,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_guests,,2023,228.0,тыс. человек,228,7.8,402,401,11,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_guests,,2024,291.0,тыс. человек,291,7.8,402,401,12,Region_Pokaz_2025.pdf,observed
+Камчатский край,tour_firms,,2010,69.0,ед.,69,7.9,404,403,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,tour_firms,,2015,79.0,ед.,79,7.9,404,403,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,tour_firms,,2020,67.0,ед.,67,7.9,404,403,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,tour_firms,,2022,112.0,ед.,112,7.9,404,403,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,tour_firms,,2023,114.0,ед.,114,7.9,404,403,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,tour_firms,,2024,113.0,ед.,113,7.9,404,403,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,tour_packages,,2010,7.9,тыс. ед.,"7,9",7.9,404,403,7,Region_Pokaz_2025.pdf,observed
+Камчатский край,tour_packages,,2015,9.1,тыс. ед.,"9,1",7.9,404,403,8,Region_Pokaz_2025.pdf,observed
+Камчатский край,tour_packages,,2020,6.2,тыс. ед.,"6,2",7.9,404,403,9,Region_Pokaz_2025.pdf,observed
+Камчатский край,tour_packages,,2022,11.9,тыс. ед.,"11,9",7.9,404,403,10,Region_Pokaz_2025.pdf,observed
+Камчатский край,tour_packages,,2023,13.1,тыс. ед.,"13,1",7.9,404,403,11,Region_Pokaz_2025.pdf,observed
+Камчатский край,tour_packages,,2024,14.3,тыс. ед.,"14,3",7.9,404,403,12,Region_Pokaz_2025.pdf,observed
+Камчатский край,domestic_tourists_sent,,2010,8.5,тыс. человек,"8,5",7.10,406,405,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,domestic_tourists_sent,,2015,10.3,тыс. человек,"10,3",7.10,406,405,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,domestic_tourists_sent,,2020,5.5,тыс. человек,"5,5",7.10,406,405,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,domestic_tourists_sent,,2022,15.7,тыс. человек,"15,7",7.10,406,405,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,domestic_tourists_sent,,2023,16.3,тыс. человек,"16,3",7.10,406,405,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,domestic_tourists_sent,,2024,16.9,тыс. человек,"16,9",7.10,406,405,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,foreign_tourists_sent,,2010,9.5,тыс. человек,"9,5",7.10,406,405,7,Region_Pokaz_2025.pdf,observed
+Камчатский край,foreign_tourists_sent,,2015,5.3,тыс. человек,"5,3",7.10,406,405,8,Region_Pokaz_2025.pdf,observed
+Камчатский край,foreign_tourists_sent,,2020,3.2,тыс. человек,"3,2",7.10,406,405,9,Region_Pokaz_2025.pdf,observed
+Камчатский край,foreign_tourists_sent,,2022,3.8,тыс. человек,"3,8",7.10,406,405,10,Region_Pokaz_2025.pdf,observed
+Камчатский край,foreign_tourists_sent,,2023,5.3,тыс. человек,"5,3",7.10,406,405,11,Region_Pokaz_2025.pdf,observed
+Камчатский край,foreign_tourists_sent,,2024,6.3,тыс. человек,"6,3",7.10,406,405,12,Region_Pokaz_2025.pdf,observed

@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html xml:lang="ru" lang="ru" class="">
+<head>
+
+	<link rel="icon" href="/favicon.png" sizes="32x32">
+<link rel="icon" href="/favicon.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/favicon.png">
+<meta name="msapplication-TileImage" content="/favicon.png">
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="robots" content="index, follow" />
+<link href="/bitrix/js/redsign/government/sticky-sidebar/sticky-sidebar.css?1698125913142" type="text/css"  rel="stylesheet" />
+<link href="/local/templates/government_default/components/bitrix/news.detail/articles/style.css?16981259531616" type="text/css"  rel="stylesheet" />
+<link href="/local/templates/government_default/assets/css/main.css?1698125953211198" type="text/css"  data-template-style="true"  rel="stylesheet" />
+<link href="/local/templates/government_default/include/topbar/type1/style.css?1698125953136" type="text/css"  data-template-style="true"  rel="stylesheet" />
+<link href="/local/templates/government_default/include/navbar/type1/style.css?16981259534267" type="text/css"  data-template-style="true"  rel="stylesheet" />
+<link href="/local/templates/government_default/components/bitrix/menu/main/style.css?16981259532392" type="text/css"  data-template-style="true"  rel="stylesheet" />
+<link href="/local/templates/government_default/include/footer/type1/style.css?1698125953864" type="text/css"  data-template-style="true"  rel="stylesheet" />
+<link href="/local/templates/government_default/components/bitrix/menu/columns/style.css?1698125953634" type="text/css"  data-template-style="true"  rel="stylesheet" />
+<link href="/local/templates/government_default/include/search/type1/dist/style.css?16981259535209" type="text/css"  data-template-style="true"  rel="stylesheet" />
+<link href="/local/templates/government_default/components/bitrix/menu/tree/style.css?16981259532021" type="text/css"  data-template-style="true"  rel="stylesheet" />
+<link href="/local/templates/government_default/template_styles.css?16994441981256" type="text/css"  data-template-style="true"  rel="stylesheet" />
+<script>if(!window.BX)window.BX={};if(!window.BX.message)window.BX.message=function(mess){if(typeof mess==='object'){for(let i in mess) {BX.message[i]=mess[i];} return true;}};</script>
+<script>(window.BX||top.BX).message({'JS_CORE_LOADING':'Загрузка...','JS_CORE_NO_DATA':'- Нет данных -','JS_CORE_WINDOW_CLOSE':'Закрыть','JS_CORE_WINDOW_EXPAND':'Развернуть','JS_CORE_WINDOW_NARROW':'Свернуть в окно','JS_CORE_WINDOW_SAVE':'Сохранить','JS_CORE_WINDOW_CANCEL':'Отменить','JS_CORE_WINDOW_CONTINUE':'Продолжить','JS_CORE_H':'ч','JS_CORE_M':'м','JS_CORE_S':'с','JSADM_AI_HIDE_EXTRA':'Скрыть лишние','JSADM_AI_ALL_NOTIF':'Показать все','JSADM_AUTH_REQ':'Требуется авторизация!','JS_CORE_WINDOW_AUTH':'Войти','JS_CORE_IMAGE_FULL':'Полный размер'});</script>
+
+<script src="/bitrix/js/main/core/core.js?1717409440494198"></script>
+
+<script>BX.Runtime.registerExtension({'name':'main.core','namespace':'BX','loaded':true});</script>
+<script>BX.setJSList(['/bitrix/js/main/core/core_ajax.js','/bitrix/js/main/core/core_promise.js','/bitrix/js/main/polyfill/promise/js/promise.js','/bitrix/js/main/loadext/loadext.js','/bitrix/js/main/loadext/extension.js','/bitrix/js/main/polyfill/promise/js/promise.js','/bitrix/js/main/polyfill/find/js/find.js','/bitrix/js/main/polyfill/includes/js/includes.js','/bitrix/js/main/polyfill/matches/js/matches.js','/bitrix/js/ui/polyfill/closest/js/closest.js','/bitrix/js/main/polyfill/fill/main.polyfill.fill.js','/bitrix/js/main/polyfill/find/js/find.js','/bitrix/js/main/polyfill/matches/js/matches.js','/bitrix/js/main/polyfill/core/dist/polyfill.bundle.js','/bitrix/js/main/core/core.js','/bitrix/js/main/polyfill/intersectionobserver/js/intersectionobserver.js','/bitrix/js/main/lazyload/dist/lazyload.bundle.js','/bitrix/js/main/polyfill/core/dist/polyfill.bundle.js','/bitrix/js/main/parambag/dist/parambag.bundle.js']);
+</script>
+<script>BX.Runtime.registerExtension({'name':'jquery','namespace':'window','loaded':true});</script>
+<script>BX.Runtime.registerExtension({'name':'redsign.government.resize-sensor','namespace':'window','loaded':true});</script>
+<script>BX.Runtime.registerExtension({'name':'redsign.government.sticky-sidebar','namespace':'window','loaded':true});</script>
+<script>(window.BX||top.BX).message({'LANGUAGE_ID':'ru','FORMAT_DATE':'DD.MM.YYYY','FORMAT_DATETIME':'DD.MM.YYYY HH:MI:SS','COOKIE_PREFIX':'BITRIX_SM','SERVER_TZ_OFFSET':'10800','UTF_MODE':'Y','SITE_ID':'s1','SITE_DIR':'/','USER_ID':'','SERVER_TIME':'1796806991','USER_TZ_OFFSET':'32400','USER_TZ_AUTO':'Y','bitrix_sessid':'49eae841c2040e8415cce62c38f6a92d'});</script>
+
+
+<script src="/bitrix/js/main/jquery/jquery-1.12.4.min.js?169812590497163"></script>
+<script src="/bitrix/js/redsign/government/resize-sensor/resize-sensor.js?169812591312543"></script>
+<script src="/bitrix/js/redsign/government/sticky-sidebar/sticky-sidebar.js?169812591324599"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<script data-skip-moving="true" src="/local/templates/government_default/components/bitrix/menu/main/resizer.js"></script>
+
+
+
+<script src="/local/templates/government_default/assets/js/utils.js?169812595343667"></script>
+<script src="/local/templates/government_default/assets/js/main.js?1698125953191626"></script>
+<script src="/local/templates/government_default/components/bitrix/menu/main/script.js?16981259539465"></script>
+<script src="/local/templates/government_default/include/search/type1/dist/script.js?16981259533811"></script>
+<script src="/local/templates/government_default/components/bitrix/news.detail/articles/script.js?16981259533281"></script>
+<script type="text/javascript">var _ba = _ba || []; _ba.push(["aid", "1b66ee5147a41ad4ca2e490118394712"]); _ba.push(["host", "kamchatka.fish.gov.ru"]); (function() {var ba = document.createElement("script"); ba.type = "text/javascript"; ba.async = true;ba.src = (document.location.protocol == "https:" ? "https://" : "http://") + "bitrix.info/ba.js";var s = document.getElementsByTagName("script")[0];s.parentNode.insertBefore(ba, s);})();</script>
+
+
+	<title>Путина – 2024: вылов тихоокеанских лососей в Дальневосточном рыбохозяйственном бассейне</title>
+</head>
+<body class="">
+
+	<div id="panel" aria-hidden="true"></div>
+
+	<header class="bg-light header">
+	<div class="d-none d-lg-block topbar">
+	<div class="container">
+		<div class="row flex-nowrap justify-content-between align-items-center">
+
+			<div class="col d-flex">
+				<a class="navbar-brand" href="/" style="margin-top: 15px"> <span class="navbar-logo" style=" display: block; float: left; margin-right: 25px;"> <img width="55px" src="/include/header/logo.svg" alt=""> </span> <span class="navbar-title" style=" display: block; line-height: 19px;">
+СЕВЕРО-ВОСТОЧНОЕ<br>
+территориальное управление Федерального агентства <br>
+по рыболовству</span> </a>
+			</div>
+
+			<div class="col d-flex flex-nowrap justify-content-end">
+                                <div class="px-4" style="line-height: 45px;">
+                                    <a href="https://fish.gov.ru/" style="
+                                    text-decoration: underline;
+                                    ">Сайт Росрыболовства</a>
+
+                                </div>
+				<div class="px-4">
+					<span class="head-social">
+<div class="social-links">
+   <span class="noMark">
+    <a class="social-link social-link--color" title="VK" href="https://vk.com/club223389319" target="_blank">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31 31" class="svg-icon icon-vk"><title>vk</title><path d="M30.724 22.433c-.084-.14-.6-1.26-3.08-3.562-2.596-2.41-2.247-2.019.88-6.187 1.905-2.538 2.667-4.088 2.428-4.75-.226-.633-1.627-.466-1.627-.466l-4.658.027s-.345-.046-.603.107c-.25.15-.41.5-.41.5s-.739 1.964-1.723 3.635c-2.076 3.524-2.907 3.71-3.246 3.491-.788-.51-.59-2.05-.59-3.143 0-3.416.517-4.84-1.01-5.208-.508-.122-.88-.203-2.176-.217-1.663-.017-3.072.006-3.868.395-.53.26-.94.84-.69.872.308.041 1.006.188 1.376.692.479.65.461 2.11.461 2.11s.275 4.02-.641 4.52c-.63.344-1.492-.356-3.343-3.555-.947-1.637-1.664-3.449-1.664-3.449s-.138-.337-.384-.517c-.298-.22-.717-.289-.717-.289l-4.43.027s-.664.02-.908.308c-.217.258-.017.789-.017.789s3.468 8.113 7.394 12.203c3.602 3.75 7.69 3.503 7.69 3.503h1.853s.56-.062.845-.37c.263-.283.253-.814.253-.814s-.037-2.486 1.118-2.852c1.138-.36 2.599 2.403 4.147 3.467 1.17.804 2.06.628 2.06.628l4.14-.059s2.167-.133 1.14-1.836z"></path></svg>
+    </a>
+  </span>
+  <span class="noMark">
+    <a class="social-link social-link--color" title="OK" href="https://ok.ru/group/70000001551895" target="_blank">
+      <svg id="sprite-ok" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 28" class="svg-icon icon-ok"><title>ok</title><g clip-path="url(#clip0)"><path d="M5.114 15.028c-.664 1.406.09 2.078 1.81 3.226 1.463.973 3.484 1.328 4.781 1.47-.531.552 1.906-1.973-5.114 5.299-1.489 1.536.908 4.001 2.395 2.497l4.027-4.182a829.25 829.25 0 014.027 4.188c1.488 1.51 3.884-.934 2.411-2.497l-5.13-5.298c1.314-.143 3.304-.52 4.749-1.472h-.001c1.72-1.154 2.474-1.825 1.82-3.231-.396-.798-1.462-1.466-2.88-.312 0 0-1.917 1.581-5.008 1.581-3.092 0-5.007-1.58-5.007-1.58-1.418-1.16-2.489-.487-2.88.31z"></path><path d="M13 14.166c3.768 0 6.844-3.171 6.844-7.075C19.844 3.171 16.768 0 13 0 9.23 0 6.154 3.171 6.154 7.091c0 3.904 3.077 7.075 6.846 7.075zm0-10.574c1.851 0 3.361 1.565 3.361 3.499 0 1.918-1.51 3.482-3.361 3.482-1.851 0-3.362-1.564-3.362-3.482 0-1.936 1.51-3.499 3.362-3.499z"></path></g></svg>
+    </a>
+  </span>
+  <span class="noMark">
+	  <a class="social-link social-link--color" title="MAX" href="https://max.ru/id4101128090_gos" target="_blank">
+		<img src="/upload/max-messenger-sign-logo20.png">
+    </a>
+  </span>
+  </div></span>
+				</div>
+
+				<a class="py-2 px-4 border-start bvi-open" itemprop="copy" href="#" title="Версия для слабовидящих">
+					<svg class="icon-svg fse-3">
+						<use xlink:href="/include/sprite.svg#eye"></use>
+					</svg>
+					<span class="visually-hidden">Версия для слабовидящих</span>
+				</a>
+				<a class="py-2 px-4 border-start" data-toggle="search" href="#" title="Поиск по сайту">
+					<svg class="icon-svg fse-4">
+						<use xlink:href="/include/sprite.svg#search"></use>
+					</svg>
+					<span class="visually-hidden">Поиск по сайту</span>
+				</a>
+			</div>
+		</div>
+	</div>
+</div>
+<nav class="navbar navbar-expand-lg navbar--main">
+
+<!--	<button class="navbar-button" data-trigger="deferred-offcanvas" data-src="/include/welcome/" data-options="true" aria-label="Информация для посетителей ресурса">
+		<span></span>
+		<span></span>
+		<span></span>
+	</button> -->
+
+	<div class="container flex-nowrap">
+
+		<a class="navbar-brand" href="/">
+			<span class="navbar-logo">
+				<img src="/include/header/logo.svg" alt="">			</span>
+
+			<span class="navbar-title">
+				<a class="navbar-brand" href="/" style="margin-top: 15px">
+<span class="navbar-title" style="display: block; line-height: 19px;">
+СЕВЕРО-ВОСТОЧНОЕ<br>
+ Территориальное управление Федерального агентства <br>по рыболовству</span> </a>			</span>
+		</a>
+
+		<button class="navbar-toggler d-lg-none" data-bs-toggle="offcanvas" data-bs-target="#offcanvas" aria-controls="offcanvas" aria-label="Главное меню">
+			<span></span>
+			<span></span>
+			<span></span>
+		</button>
+
+		<div class="collapse navbar-collapse flex-fill" style="overflow: hidden;">
+			<ul class="navbar-nav nav-main">
+			<li class="nav-item is-nested">
+			<a class="nav-link" href="/about/">Об управлении</a>
+			<div class="nav-megamenu" aria-hidden="true">
+					<div class="container">
+						<div class="nav-megamenu__columns">
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/structure/">
+										Структура									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/regulation/">
+										Положение									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/rukovodstvo/">
+										Руководство									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/istoriya.php">
+										История									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/gosudarstvennaya-sluzhba">
+										Государственная служба									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/spetsialnaya-otsenka-usloviy-truda/">
+										Специальная оценка условий труда									</a>
+								</div>
+													</div>
+					</div>
+				</div>
+						</li>
+				<li class="nav-item is-nested">
+			<a class="nav-link" href="/territory/">Территориальные управления</a>
+			<div class="nav-megamenu" aria-hidden="true">
+					<div class="container">
+						<div class="nav-megamenu__columns">
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/territory/Kamchatka_Krai/">
+										Камчатский край									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/territory/Chukotka_Autonomous_Okrug/">
+										Чукотский АО									</a>
+								</div>
+													</div>
+					</div>
+				</div>
+						</li>
+				<li class="nav-item is-nested">
+			<a class="nav-link" href="/activities/">Отраслевая деятельность</a>
+			<div class="nav-megamenu" aria-hidden="true">
+					<div class="container">
+						<div class="nav-megamenu__columns">
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/activities/organizatsiya-rybolovstva/">
+										Организация рыболовства									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/activities/akvakultura/">
+										Аквакультура									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/activities/iskusstvennoe-vosproizvodstvo/">
+										Искусственное воспроизводство									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/activities/water-use/">
+										Согласование размещение хозяйственных или иных объектов									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/activities/kontrolno-nadzornaya-deyatelnost/">
+										Федеральный государственный контроль (надзор) в области рыболовства и сохранения водных биоресурсов									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/activities/obratnaya-svyaz/">
+										Обратная связь									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/activities/federalnyy-gosudarstvennyy-kontrol-nadzor-v-oblasti-torgovogo-moreplavaniya-i-vnutrennego-vodnogo-tr/">
+										Федеральный государственный контроль (надзор) в области торгового мореплавания и внутреннего водного транспорта в отношении обеспечения безопасности плавания судов рыбопромыслового флота в районах промысла при осуществлении рыболовства									</a>
+								</div>
+													</div>
+					</div>
+				</div>
+						</li>
+				<li class="nav-item is-nested">
+			<a class="nav-link" href="/docs/">Документы</a>
+			<div class="nav-megamenu" aria-hidden="true">
+					<div class="container">
+						<div class="nav-megamenu__columns">
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/docs/zakoni/">
+										Законы									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/docs/ukazi-prezidenta/">
+										Указы Президента РФ									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/docs/postanovleniia-i-rasporiazheni/">
+										Постановления и распоряжения Правительства РФ									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/docs/prikazi-i-rasporiazheniia-mini/">
+										Приказы и распоряжения Министерства сельского хозяйства РФ и Федерального агентства по рыболовству									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/docs/perechni-normovyh-actov/">
+										Перечни нормативных правовых актов, содержащих обязательные требования									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/docs/prikazy-generalnoj-prokuratury-rf/">
+										Приказы Генеральной прокуратуры РФ									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/docs/prikazi-i-rasporiazheniia-upra/">
+										Приказы и распоряжения Управления									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/docs/proekti-normativno-pravovih-ak/">
+										Проекты нормативно правовых актов									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/docs/prokuror-razyasnyaet/">
+										Прокурор разъясняет									</a>
+								</div>
+													</div>
+					</div>
+				</div>
+						</li>
+				<li class="nav-item">
+			<a class="nav-link" href="/uchet-setey/">Учет сетей</a>
+					</li>
+				<li class="nav-item is-nested">
+			<a class="nav-link" href="/about/antikorruptsionnaya-deyatelnost/">Противодействие коррупции</a>
+			<div class="nav-megamenu" aria-hidden="true">
+					<div class="container">
+						<div class="nav-megamenu__columns">
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/antikorruptsionnaya-deyatelnost/protivodeystvie-korruptsii/">
+										Противодействие коррупции									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/antikorruptsionnaya-deyatelnost/normativnye-pravovye-i-inye-akty-v-sfere-protivodeystviya-korruptsii/">
+										Нормативные правовые и иные акты в сфере противодействия коррупции									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/antikorruptsionnaya-deyatelnost/antikorruptsionnaya-ekspertiza/">
+										Антикоррупционная экспертиза									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/antikorruptsionnaya-deyatelnost/metodicheskie-materialy/">
+										Методические материалы									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/antikorruptsionnaya-deyatelnost/spravki-formy-i-blanki/">
+										Справки, формы и бланки									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/antikorruptsionnaya-deyatelnost/svedeniya-o-dokhodakh-ob-imushchestve-i-obyazatelstvakh-imushchestvennogo-kharaktera/">
+										Сведения о доходах, расходах, об имуществе и обязательствах имущественного характера									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/antikorruptsionnaya-deyatelnost/deyatelnost-komissii-po-soblyudeniyu-trebovaniy-k-sluzhebnomu-povedeniyu-i-uregulirovaniyu-konflikto/">
+										Деятельность комиссии по соблюдению требований к служебному поведению и урегулированию конфликтов интересов									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/antikorruptsionnaya-deyatelnost/obratnaya-svyaz-dlya-soobshcheniy-o-faktakh-korruptsii/">
+										Обратная связь для сообщений о фактах коррупции									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/about/antikorruptsionnaya-deyatelnost/chasto-zadavaemye-voprosy/">
+										Часто задаваемые вопросы									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="https://forms.yandex.ru/u/6660d7c890fa7b0f6df9f6a6/">
+										Опрос									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/obrashcheniya-grazhdan/">
+										Обращения граждан									</a>
+								</div>
+													</div>
+					</div>
+				</div>
+						</li>
+				<li class="nav-item is-nested">
+			<a class="nav-link" href="/press/">Пресс-служба</a>
+			<div class="nav-megamenu" aria-hidden="true">
+					<div class="container">
+						<div class="nav-megamenu__columns">
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/press/press-sluzhba/">
+										Объединенная пресс-служба									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/press/news/">
+										Новости									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/press/obyavleniya/">
+										Объявления									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/press/anounces/">
+										Анонсы									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/press/speeches/">
+										Выступления и интервью руководства									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/press/media-review/">
+										Обзор СМИ									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/press/photogallery/">
+										Фотогалерея									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/press/video/">
+										Видео									</a>
+								</div>
+															<div class="nav-megamenu__item">
+									<a class="nav-megamenu__link" href="/press/regionalnye-novosti/">
+										Региональные новости									</a>
+								</div>
+													</div>
+					</div>
+				</div>
+						</li>
+				<li class="nav-item">
+			<a class="nav-link" href="/contacts/">Контакты</a>
+					</li>
+				<li class="nav-item">
+			<a class="nav-link" href="/priem-dokumentov/">Прием документов</a>
+					</li>
+				<li class="nav-item">
+			<a class="nav-link" href="https://kamchatka.fish.gov.ru/press/regionalnye-novosti/napominanie-o-edinom-po-upravleniyu-telefonnom-nomere-goryachaya-liniya-rybookhrany/">Горячая линия</a>
+					</li>
+		
+	<li class="nav-item is-dots dropdown" style="display: none;">
+		<a href="#" class="nav-link">
+			<svg style="font-size: 1.5rem;" class="icon-svg" viewBox="0 0 24 24">
+				<path d="M0 0h24v24H0z" fill="none"></path>
+				<path d="M6 10c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm12 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-6 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"></path>
+			</svg>
+		</a>
+		<ul class="dropdown-menu"></ul>
+	</li>
+</ul>
+<script data-skip-moving="true">(function() { mainMenuResizer(document.querySelector('.nav-main')); }());</script>
+<script>
+	new MainNavigation(document.querySelector('.nav-main'))
+</script>		</div>
+
+	</div>
+</nav><nav class="container breadcrumb-container" aria-label="breadcrumb"><ol class="breadcrumb list-unstyled" itemscope itemtype="http://schema.org/BreadcrumbList"><li class="breadcrumb-item d-none d-md-inline-block" itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem"><a  itemprop="item" href="/" title="Главная"><span itemprop="name">Главная</span><meta itemprop="position" content="1"></a></li><li class="breadcrumb-item d-none d-md-inline-block" itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem"><a  itemprop="item" href="/press/" title="Пресс-служба"><span itemprop="name">Пресс-служба</span><meta itemprop="position" content="2"></a></li><li class="breadcrumb-item breadcrumb-item--prev" itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem"><a  itemprop="item" href="/press/regionalnye-novosti/" title="Региональные новости"><span itemprop="name">Региональные новости</span><meta itemprop="position" content="3"></a></li><li class="breadcrumb-item active d-none d-md-inline-block"><span class="breadcrumb-menu-link">Путина – 2024: вылов тихоокеанских лососей в Дальневосточном рыбохозяйственном бассейне</span></li></ol></nav></header>
+	<div class="flex-fill main container main--has-sidebar">
+		<div class="main__inner">
+			<main class="main__content">
+				<h1 class="main__title">Путина – 2024: вылов тихоокеанских лососей в Дальневосточном рыбохозяйственном бассейне</h1>
+<article class="article-detail" id="bx_1878455859_2254" itemscope itemtype="http://schema.org/NewsArticle">
+
+				<h2 class="visually-hidden" itemprop="name headline">Путина – 2024: вылов тихоокеанских лососей в Дальневосточном рыбохозяйственном бассейне</h2>
+				<div class="article-detail__body" itemprop="articleBody">
+
+		<div class="article-detail__content">
+			<p style="text-align: justify;">
+ <span style="font-size: 14pt;">Суммарный объем вылова тихоокеанских лососей в Дальневосточном рыбохозяйственном бассейне составил 231 841 тонну и отклонением от прогнозов в 27,5 %. </span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;"> </span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;">
+	В настоящее время промышленное рыболовство осуществляется только в ряде районов Сахалинской области, согласно региональным стратегиям. </span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;"> </span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;">
+	Традиционно Камчатский край занимает первое место по вылову, добыв 130 758 тонн (56,4 %), второй – Сахалинская область с 50 029 тонн (21,6 %), третий – Хабаровский край с 39 885 тонн (17,2 %). </span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;"> </span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;">
+	В сумме Магаданская область, Приморский край и Чукотский автономный округ выловили 11 169 тонн. </span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;"> </span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;">
+	Структура уловов: горбуша – 136 209 тонн, кета – 51 048 тонн, нерка – 35 948 тонн, кижуч – 8 274 тонны, чавыча – 321 тонна, симы – 41 тонна. </span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;"> </span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;">
+	Лососевая путина завершится 30 ноября на Южно - Курильских островах. </span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;"> </span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;">
+	Источник: ВНИРО</span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;"><br>
+ </span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;"><br>
+ </span>
+</p>
+<p style="text-align: justify;">
+ <span style="font-size: 14pt;"><br>
+ </span>
+</p>		</div>
+	</div>
+	<br />
+			<time class="article-detail__date" datetime="2024-10-18" itemprop="datePublished">
+			18 октября 2024		</time>
+		</article>
+<br /><br />
+<script>
+(function () {
+	new NewsDetailArticle(document.getElementById('bx_1878455859_2254'));
+}());
+</script>
+<p><a href="/press/regionalnye-novosti/">Возврат к списку</a></p>
+			</main>
+
+							<div class="main__sidebar">
+											<div class="sticky-sidebar">
+							<div class="sticky-sidebar__inner">
+						
+					<h2 class="visually-hidden">Боковая панель</h2>
+
+	<div class="card card--menu fs-7 lh-142 mb-20px">
+		<div class="card-body">
+			<div class="list-group list-group-flush" id="menu-XEVOpk">
+										<a class="list-group-item list-group-item-action border-0" href="/press/press-sluzhba/">Объединенная пресс-служба</a>
+												<a class="list-group-item list-group-item-action border-0" href="/press/news/">Новости</a>
+												<a class="list-group-item list-group-item-action border-0" href="/press/obyavleniya/">Объявления</a>
+												<a class="list-group-item list-group-item-action border-0" href="/press/anounces/">Анонсы</a>
+												<a class="list-group-item list-group-item-action border-0" href="/press/speeches/">Выступления и интервью руководства</a>
+												<a class="list-group-item list-group-item-action border-0" href="/press/media-review/">Обзор СМИ</a>
+												<a class="list-group-item list-group-item-action border-0" href="/press/photogallery/">Фотогалерея</a>
+												<a class="list-group-item list-group-item-action border-0" href="/press/video/">Видео</a>
+												<a class="list-group-item list-group-item-action border-0 active" href="/press/regionalnye-novosti/">Региональные новости</a>
+									</div>
+		</div>
+	</div>
+	<div class="card fs-7 lh-142 mb-20px" id="bx_4143949705_615">
+	<div class="card-body">
+					<img src="/upload/iblock/85e/9cltjcvryuh04u03crrcrdzvs5dss46m.svg" alt="Виртуальная приемная" class="card-icon icon-svg mb-4">
+						<h3 class="card-title h5 lh-133 fw-medium mb-2">
+									<a href="/obrashcheniya-grazhdan/internet-priemnaya/" >
+						Виртуальная приемная					</a>
+								</h3>
+
+						<div class="card-text col-11">
+				Оставьте ваше обращение в интернет-приемной на нашем сайте			</div>
+				</div>
+</div>
+		<div class="card fs-7 lh-142 mb-20px card--borderless" id="bx_3218110189_614">
+			<img
+				src="/upload/iblock/d98/jrgbnil7zsfg6lr13ql3syplwr9b5o92.jpg"
+				class="card-img"
+				alt="Есть вопросы?"
+				width="390"
+				height="483"
+			>
+			<div class="card-body card-img-overlay d-flex flex-column">
+
+				<h3 class="card-title h5 lh-133 fw-medium mb-2">
+					Есть вопросы?				</h3>
+
+									<div class="card-text flex-grow-1">
+						Напишите ваш вопрос в интернет-приемной					</div>
+										<div>
+													<a
+								class="btn btn-primary"
+								href="/obrashcheniya-grazhdan/internet-priemnaya/"
+																>Подробнее							</a>
+												</div>
+								</div>
+		</div>
+		
+													</div>
+							</div>
+										</div>
+
+									<script>
+						(function () {
+
+							new StickySidebar(document.querySelector('.sticky-sidebar'), {
+								containerSelector: '.main__inner',
+								innerWrapperSelector: '.sticky-sidebar__inner',
+								topSpacing: 30,
+								minWidth: 991
+							})
+						}());
+					</script>
+					
+		</div>
+	</div>
+
+	<footer class="l-footer l-footer--type1 bg-dark pt-4 pt-lg-5">
+	<div class="container">
+		<div class="l-footer__row pb-4 mb-4 border-bottom">
+			<div class="row">
+
+				<div class="col-12 col-lg-4">
+					<div class="l-footer__logo d-none d-lg-block pb-2">
+													<a href="/" class="text-decoration-none">
+								<a class="navbar-brand" href="/" style="margin-top: 15px"> <span class="navbar-logo" style=" display: block; float: left; margin-right: 25px;"> <img width="55px" src="/include/header/logo.svg" alt=""> </span> <span class="navbar-title" style=" display: block; line-height: 19px;">
+СЕВЕРО-ВОСТОЧНОЕ<br>
+ Территориальное управление Федерального агентства <br>
+по рыболовству</span> </a>							</a>
+												</div>
+				</div>
+
+				<div class="col-12 col-lg-4">
+					<div class="l-footer__menu-short pt-3 pt-lg-0 pb-2 mb-4 mb-lg-0">
+											</div>
+				</div>
+
+				<div class="col-12 col-lg-4">
+					<div class="l-footer__contacts pb-3 pb-lg-2">
+						<br>
+<br>
+					</div>
+				</div>
+
+			</div>
+		</div>
+
+		<div class="l-footer__row d-none d-lg-block pt-3 pb-2 mb-4 border-bottom">
+				<ul class="menu menu--columns row-columns row-columns-lg-3 list-unstyled mb-0" id="menu-rIpOz9">
+							<li class="menu__item menu__item--level-1">
+					<span class="d-block pt-0 pb-3">
+													<a class="menu__item-link fs-3 fw-medium" href="/about/">Об управлении</a>
+												</span>
+
+											<ul class="menu__submenu list-unstyled mt-0 mb-4 mb-lg-2 pb-2 pb-lg-4">
+									<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/structure/">Структура</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/regulation/">Положение</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/rukovodstvo/">Руководство</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/istoriya.php">История</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/gosudarstvennaya-sluzhba">Государственная служба</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/spetsialnaya-otsenka-usloviy-truda/">Специальная оценка условий труда</a>
+						</li>
+								</ul>
+										</li>
+								<li class="menu__item menu__item--level-1">
+					<span class="d-block pt-0 pb-3">
+													<a class="menu__item-link fs-3 fw-medium" href="/territory/">Территориальные управления</a>
+												</span>
+
+											<ul class="menu__submenu list-unstyled mt-0 mb-4 mb-lg-2 pb-2 pb-lg-4">
+									<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/territory/Kamchatka_Krai/">Камчатский край</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/territory/Chukotka_Autonomous_Okrug/">Чукотский АО</a>
+						</li>
+								</ul>
+										</li>
+								<li class="menu__item menu__item--level-1">
+					<span class="d-block pt-0 pb-3">
+													<a class="menu__item-link fs-3 fw-medium" href="/activities/">Отраслевая деятельность</a>
+												</span>
+
+											<ul class="menu__submenu list-unstyled mt-0 mb-4 mb-lg-2 pb-2 pb-lg-4">
+									<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/activities/organizatsiya-rybolovstva/">Организация рыболовства</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/activities/akvakultura/">Аквакультура</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/activities/iskusstvennoe-vosproizvodstvo/">Искусственное воспроизводство</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/activities/water-use/">Согласование размещение хозяйственных или иных объектов</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/activities/kontrolno-nadzornaya-deyatelnost/">Федеральный государственный контроль (надзор) в области рыболовства и сохранения водных биоресурсов</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/activities/obratnaya-svyaz/">Обратная связь</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/activities/federalnyy-gosudarstvennyy-kontrol-nadzor-v-oblasti-torgovogo-moreplavaniya-i-vnutrennego-vodnogo-tr/">Федеральный государственный контроль (надзор) в области торгового мореплавания и внутреннего водного транспорта в отношении обеспечения безопасности плавания судов рыбопромыслового флота в районах промысла при осуществлении рыболовства</a>
+						</li>
+								</ul>
+										</li>
+								<li class="menu__item menu__item--level-1">
+					<span class="d-block pt-0 pb-3">
+													<a class="menu__item-link fs-3 fw-medium" href="/docs/">Документы</a>
+												</span>
+
+											<ul class="menu__submenu list-unstyled mt-0 mb-4 mb-lg-2 pb-2 pb-lg-4">
+									<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/docs/zakoni/">Законы</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/docs/ukazi-prezidenta/">Указы Президента РФ</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/docs/postanovleniia-i-rasporiazheni/">Постановления и распоряжения Правительства РФ</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/docs/prikazi-i-rasporiazheniia-mini/">Приказы и распоряжения Министерства сельского хозяйства РФ и Федерального агентства по рыболовству</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/docs/perechni-normovyh-actov/">Перечни нормативных правовых актов, содержащих обязательные требования</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/docs/prikazy-generalnoj-prokuratury-rf/">Приказы Генеральной прокуратуры РФ</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/docs/prikazi-i-rasporiazheniia-upra/">Приказы и распоряжения Управления</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/docs/proekti-normativno-pravovih-ak/">Проекты нормативно правовых актов</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/docs/prokuror-razyasnyaet/">Прокурор разъясняет</a>
+						</li>
+								</ul>
+										</li>
+								<li class="menu__item menu__item--level-1">
+					<span class="d-block pt-0 pb-3">
+													<a class="menu__item-link fs-3 fw-medium" href="/uchet-setey/">Учет сетей</a>
+												</span>
+
+									</li>
+								<li class="menu__item menu__item--level-1">
+					<span class="d-block pt-0 pb-3">
+													<a class="menu__item-link fs-3 fw-medium" href="/about/antikorruptsionnaya-deyatelnost/">Противодействие коррупции</a>
+												</span>
+
+											<ul class="menu__submenu list-unstyled mt-0 mb-4 mb-lg-2 pb-2 pb-lg-4">
+									<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/antikorruptsionnaya-deyatelnost/protivodeystvie-korruptsii/">Противодействие коррупции</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/antikorruptsionnaya-deyatelnost/normativnye-pravovye-i-inye-akty-v-sfere-protivodeystviya-korruptsii/">Нормативные правовые и иные акты в сфере противодействия коррупции</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/antikorruptsionnaya-deyatelnost/antikorruptsionnaya-ekspertiza/">Антикоррупционная экспертиза</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/antikorruptsionnaya-deyatelnost/metodicheskie-materialy/">Методические материалы</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/antikorruptsionnaya-deyatelnost/spravki-formy-i-blanki/">Справки, формы и бланки</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/antikorruptsionnaya-deyatelnost/svedeniya-o-dokhodakh-ob-imushchestve-i-obyazatelstvakh-imushchestvennogo-kharaktera/">Сведения о доходах, расходах, об имуществе и обязательствах имущественного характера</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/antikorruptsionnaya-deyatelnost/deyatelnost-komissii-po-soblyudeniyu-trebovaniy-k-sluzhebnomu-povedeniyu-i-uregulirovaniyu-konflikto/">Деятельность комиссии по соблюдению требований к служебному поведению и урегулированию конфликтов интересов</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/antikorruptsionnaya-deyatelnost/obratnaya-svyaz-dlya-soobshcheniy-o-faktakh-korruptsii/">Обратная связь для сообщений о фактах коррупции</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/about/antikorruptsionnaya-deyatelnost/chasto-zadavaemye-voprosy/">Часто задаваемые вопросы</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="https://forms.yandex.ru/u/6660d7c890fa7b0f6df9f6a6/">Опрос</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/obrashcheniya-grazhdan/">Обращения граждан</a>
+						</li>
+								</ul>
+										</li>
+								<li class="menu__item menu__item--level-1">
+					<span class="d-block pt-0 pb-3">
+													<a class="menu__item-link fs-3 fw-medium" href="/press/">Пресс-служба</a>
+												</span>
+
+											<ul class="menu__submenu list-unstyled mt-0 mb-4 mb-lg-2 pb-2 pb-lg-4">
+									<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/press/press-sluzhba/">Объединенная пресс-служба</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/press/news/">Новости</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/press/obyavleniya/">Объявления</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/press/anounces/">Анонсы</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/press/speeches/">Выступления и интервью руководства</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/press/media-review/">Обзор СМИ</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/press/photogallery/">Фотогалерея</a>
+						</li>
+				<li class="menu__item menu__item--level-2">
+							<a class="menu__item-link" href="/press/video/">Видео</a>
+						</li>
+				<li class="menu__item menu__item--level-2 menu__item--active">
+							<a class="menu__item-link" href="/press/regionalnye-novosti/">Региональные новости</a>
+						</li>
+								</ul>
+										</li>
+								<li class="menu__item menu__item--level-1">
+					<span class="d-block pt-0 pb-3">
+													<a class="menu__item-link fs-3 fw-medium" href="/contacts/">Контакты</a>
+												</span>
+
+									</li>
+								<li class="menu__item menu__item--level-1">
+					<span class="d-block pt-0 pb-3">
+													<a class="menu__item-link fs-3 fw-medium" href="/priem-dokumentov/">Прием документов</a>
+												</span>
+
+									</li>
+								<li class="menu__item menu__item--level-1">
+					<span class="d-block pt-0 pb-3">
+													<a class="menu__item-link fs-3 fw-medium" href="https://kamchatka.fish.gov.ru/press/regionalnye-novosti/napominanie-o-edinom-po-upravleniyu-telefonnom-nomere-goryachaya-liniya-rybookhrany/">Горячая линия</a>
+												</span>
+
+									</li>
+					</ul>
+			</div>
+
+		<div class="l-footer__row pt-3 pb-4 mb-4 fs-7">
+			<div class="row">
+				<div class="col-12 col-lg-12">
+					<div class="l-footer__copyright mb-3 mb-lg-0">
+						© 2023 СЕВЕРО-ВОСТОЧНОЕ Территориальное управление Федерального агентства по рыболовству<br>
+ <br>
+ О нарушениях в области рыболовства и сохранения водных биологических ресурсах и среды их обитания необходимо сообщать на&nbsp;"Горячую линию" рыбоохраны&nbsp;При цитировании материалов в сети Интернет гиперссылка на&nbsp;<a href="https://kamchatka.fish.gov.ru" target="_blank">www.kamchatka.fish.gov.ru</a> обязательна.<br>
+ <br>					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+
+	<div class="search-popup" tabindex="-1">
+	<div class="search-popup__inner">
+		<button type="button" class="btn-close text-reset" data-toggle="search" aria-label="Закрыть">
+			<span class="visually-hidden">Поиск по сайту</span>
+			<svg class="icon-svg">
+				<use xlink:href="/include/sprite.svg#close"></use>
+			</svg>
+		</button>
+		<div class="container">
+			<h2 class="search-popup__title">Поиск по сайту</h2>
+			<div class="search-popup__searchzone">
+				<form action="/search/index.php">
+
+	<div class="d-flex flex-nowrap">
+		<input class="form-control form-control-lg" placeholder="Введите запрос для поиска" type="text" name="q" value="" size="15" maxlength="50">
+		<button class="ms-2 btn btn-primary">Найти</button>
+	</div>
+
+	<div class="d-flex flex-wrap mt-4">
+					<a href="/search/index.php?q=%D0%9D%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%20%D0%BE%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5" class="hint">Написать обращение</a>
+						<a href="/search/index.php?q=%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B" class="hint">Документы</a>
+						<a href="/search/index.php?q=%D0%A0%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F" class="hint">Разрешения</a>
+						<a href="/search/index.php?q=%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8" class="hint">Новости</a>
+						<a href="/search/index.php?q=%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B" class="hint">Контакты</a>
+				</div>
+
+</form>			</div>
+			<div class="search-popup__services">
+				<section class="section">
+	<h2 class="section__title pb-3 h3">
+		Популярные услуги в вашем регионе	</h2>
+		<div class="row row-cols-1 row-cols-md-1 row-cols-lg-1 gy-3">
+					<div class="col">
+				<div class="card card--border fs-7 lh-142 h-100" id="bx_651765591_615">
+					<div class="card-body d-flex align-items-center">
+													<img
+								src="/upload/iblock/85e/9cltjcvryuh04u03crrcrdzvs5dss46m.svg"
+								alt="Виртуальная приемная"
+								class="card-icon icon-svg ms-0 me-4"
+								width="64"
+								height="64"
+							>
+													<div class="col-12 col-md-9 col-xl-7 flex-shrink-1">
+															<h3 class="card-title h5 lh-133 fw-medium mb-2">
+																			<a href="/obrashcheniya-grazhdan/internet-priemnaya/" target="_self">
+											Виртуальная приемная										</a>
+																		</h3>
+																<div class="card-text">Оставьте ваше обращение в интернет-приемной на нашем сайте</div>
+														</div>
+					</div>
+				</div>
+			</div>
+				</div>
+
+	
+</section>			</div>
+		</div>
+	</div>
+</div>
+	<div class="offcanvas offcanvas-menu offcanvas-start bg-primary" tabindex="-1" id="offcanvas">
+	<div class="px-3">
+		<div class="offcanvas-header fs-5 px-0">
+			<!--'start_frame_cache_iIjGFB'-->	<a class="d-flex align-items-center text-decoration-none py-2" href="/auth/" aria-label="Авторизация">
+		<svg class="icon-svg fse-3 me-2">
+			<use xlink:href="/include/sprite.svg#account"></use>
+		</svg>
+		Авторизация	</a>
+	<!--'end_frame_cache_iIjGFB'-->			<button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Закрыть">
+				<svg class="icon-svg">
+					<use xlink:href="/include/sprite.svg#close"></use>
+				</svg>
+			</button>
+		</div>
+	</div>
+	<div class="offcanvas-body">
+		<ul class="list-unstyled tree-nav">
+			
+					<li class="tree-nav__item">
+				<div class="tree-nav__title">
+					<a href="/about/" class="tree-nav__link">Об управлении</a>
+				</div>
+			</li>
+						
+					<li class="tree-nav__item">
+				<div class="tree-nav__title">
+					<a href="/territory/" class="tree-nav__link">Территориальные управления</a>
+				</div>
+			</li>
+						
+					<li class="tree-nav__item">
+				<div class="tree-nav__title">
+					<a href="/activities/" class="tree-nav__link">Отраслевая деятельность</a>
+				</div>
+			</li>
+						
+					<li class="tree-nav__item">
+				<div class="tree-nav__title">
+					<a href="/docs/" class="tree-nav__link">Документы</a>
+				</div>
+			</li>
+						
+					<li class="tree-nav__item">
+				<div class="tree-nav__title">
+					<a href="/uchet-setey/" class="tree-nav__link">Учет сетей</a>
+				</div>
+			</li>
+						
+					<li class="tree-nav__item">
+				<div class="tree-nav__title">
+					<a href="/about/antikorruptsionnaya-deyatelnost/" class="tree-nav__link">Противодействие коррупции</a>
+				</div>
+			</li>
+						
+					<li class="tree-nav__item tree-nav__item--selected">
+				<div class="tree-nav__title">
+					<a href="/press/" class="tree-nav__link">Пресс-служба</a>
+				</div>
+			</li>
+						
+					<li class="tree-nav__item">
+				<div class="tree-nav__title">
+					<a href="/contacts/" class="tree-nav__link">Контакты</a>
+				</div>
+			</li>
+						
+					<li class="tree-nav__item">
+				<div class="tree-nav__title">
+					<a href="/priem-dokumentov/" class="tree-nav__link">Прием документов</a>
+				</div>
+			</li>
+						
+					<li class="tree-nav__item">
+				<div class="tree-nav__title">
+					<a href="https://kamchatka.fish.gov.ru/press/regionalnye-novosti/napominanie-o-edinom-po-upravleniyu-telefonnom-nomere-goryachaya-liniya-rybookhrany/" class="tree-nav__link">Горячая линия</a>
+				</div>
+			</li>
+				
+	</ul>	</div>
+	<div class="offcanvas-footer">
+		<a class="offcanvas-link" href="#" data-toggle="search">
+			<svg class="icon-svg">
+				<use xlink:href="/include/sprite.svg#search"></use>
+			</svg>
+			Поиск по сайту		</a>
+		<a class="offcanvas-link bvi-open" href="#" itemprop="copy">
+			<svg class="icon-svg">
+				<use xlink:href="/include/sprite.svg#eye"></use>
+			</svg>
+			Версия для слабовидящих		</a>
+	</div>
+</div>
+	</body>
+</html>

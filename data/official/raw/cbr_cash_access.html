@@ -1,0 +1,1325 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="format-detection" content="telephone=no" />
+<meta name="zoom:lang" content="ru" />
+    <meta name="zoom:last-modified" content="Fri, 04 Dec 2026 07:17:00 GMT" />
+<title>Наличное денежное обращение | Банк России</title>
+
+
+
+    <meta property="og:image" content="/common/images/share-1.jpg" />
+
+    
+
+
+            <link rel="stylesheet" type="text/css" href="/common/libs/jquery-ui/jquery-ui.min.css?v=v478607061" media="all">
+
+            <!--[if IE 9]><link rel="stylesheet" type="text/css" href="/common/style/main-ie9.css?v=v1337212920" media="all"><![endif]-->
+
+            <!--[if gt IE 9]><!--><link rel="stylesheet" type="text/css" href="/common/style/main.min.css?v=v659153854" media="all"><!--<![endif]-->
+
+
+        <script type="text/javascript" src="/common/libs/jquery-3.7.1.min.js?v=v735956814"></script>
+
+
+
+        <script type="text/javascript" src="/common/libs/jquery-ui/jquery-ui.min.js?v=v478607061"></script>
+
+        <script type="text/javascript" src="/common/libs/jquery.inputmask.min.js?v=v478607061"></script>
+
+
+        <script type="text/javascript" src="/common/scripts/vendor.js?v=v4270970564"></script>
+
+        <script type="text/javascript" src="/common/libs/jquery.floatThead.min.js?v=v478607061"></script>
+
+
+
+            <script type="text/javascript" src="/common/libs/highcharts.js?v=v478607061"></script>
+
+            <script type="text/javascript" src="/common/libs/exporting.js?v=v478607061"></script>
+
+
+
+
+        <script type="text/javascript" src="/common/libs/popper.js?v=v478607061"></script>
+
+        <script type="text/javascript" src="/common/libs/tippy.js?v=v478607061"></script>
+
+        <script type="text/javascript" src="/common/scripts/main.min.js?v=v1337212920"></script>
+
+
+        <script type="text/javascript" src="/common/libs/localization-ru.js?v=v712023859"></script>
+        <script type="text/javascript" src="/js/jquery.ui.autocomplete-ru.js?v=v1043438991"></script>
+
+        <script type="text/javascript" src="/js/jquery.cookie.min.js?v=v4260771145"></script>
+
+        <script type="text/javascript" src="/js/site.js?v=v2848633841"></script>
+
+
+
+<link href="/f/r/logostyle/logostyle.css?v=v2056593108" rel="stylesheet" type="text/css" />
+
+
+<script src="/Modules/Queries/Scripts/charts.js?v=v2127569593" type="text/javascript"></script>
+<script src="/f/r/logostyle/logostyle.js?v=v2934050616" type="text/javascript"></script>
+<script src="/f/r/superglobal/als/vertical-fixer.js?v=v3620410039" type="text/javascript"></script>
+    <script type="text/javascript">
+        $(function () {
+            var $menu = $('[data-menu]'),
+                $menuItemBtn = $menu.find('[data-menu-item-btn]'),
+                $menuShow = $('[data-menu-show],.header_burger-big'),
+                $menuClose = $('[data-menu-close]');
+            var config = $menu.data('config');
+
+            $menuShow.on('click.cms_loadwholesite mouseenter.cms_loadwholesite', function (event) {
+                loadWholeSite();
+            });
+
+            var xhr = null;
+            function loadWholeSite() {
+                if (xhr === null) {
+                    $('.menu_wrap .networks-circle').html($('.networks-circle.footer_networks').html());
+                    $('.menu_wrap .header_search').html($('.header .offsetMenu .header_search').html());
+
+                    $('[data-cms-wholesite-placeholder]').addClass('with-centered-loader').empty();
+                    xhr = $.ajax(config.url, {
+                        dataType: "html",
+                        method: "get",
+                        success: function (html) {
+                            $('[data-cms-wholesite-placeholder]').replaceWith(html);
+
+                            $menu.find('.menu_tab[data-tabs-tab]').each(function () {
+                                var tab = $(this).data('tabs-tab');
+                                $(this).toggle($menu.find('[data-tabs-content="' + tab + '"]').length != 0);
+                            });
+
+                            $menu.trigger('new-html');
+
+                            for (var i in config.catalogPath) {
+                                $menu.find('li[data-catalog-id="' + config.catalogPath[i] + '"]')
+                                    .addClass("_active");
+                                $menu.find('li[data-catalog-id="' + config.catalogPath[i] + '"]')
+                                    .closest('[data-tabs-content]')
+                                    .trigger('open-anchor');
+                            }
+
+                            $menuShow.off('click.cms_loadwholesite mouseenter.cms_loadwholesite');
+                        },
+                        error: function () {
+                            $('[data-cms-wholesite-placeholder]').removeClass('with-centered-loader')
+                                .append('<div class="menu_content offset-md-1">' +
+                                    '<span class="group-error field-validation-error">Не удалось загрузить карту сайта. <a href="#">Попробуйте еще раз.</a></span>' +
+                                    '</div>')
+                                .find('a')
+                                .on('click', function () { loadWholeSite(); });
+                        },
+                        complete: function () {
+                            xhr = null;
+                        }
+                    });
+                }
+            }
+        });
+    </script>
+
+
+<script>
+    if (window.localStorage) {
+        if (localStorage.getItem('vision-impaired'))
+            document.getElementsByTagName('html')[0].className += ' vision-impaired';
+    }
+</script>
+<script>
+    document.documentElement.style.setProperty('--scrollbar-width', '17px');
+    setTimeout(function () {
+        
+        var div = document.createElement('div');
+
+        div.style.overflowY = 'scroll';
+        div.style.width = '50px';
+        div.style.height = '50px';
+
+        
+        div.style.visibility = 'hidden';
+
+        document.body.appendChild(div);
+        var scrollWidth = Math.max(div.offsetWidth - div.clientWidth, 0.15); 
+        document.body.removeChild(div);
+        
+        document.documentElement.style.setProperty('--scrollbar-width', scrollWidth + 'px');
+    }, 0);
+</script>
+
+
+
+
+    
+</head>
+<body class="page-v3 page-v3-inside">
+
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(5774506, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/5774506" style="position:absolute; left:-9999px;" alt="" /></div></noscript>    
+<!-- /Yandex.Metrika counter -->
+        
+    
+
+    <div class="header-print">
+    <div class="offsetMenu">
+        <div class="header-print_inner">
+            <img class="header-print_logo" alt="cbr" src="/common/images/logo.svg">
+            <ul class="header-print_contacts">
+<li>107016, Москва, ул. Неглинная, д.&nbsp;12, к. В, Банк России</li>
+<li><nobr class="phone">8 800 300-30-00</nobr></li>
+<li>www.cbr.ru</li>
+</ul>
+
+        </div>
+    </div>
+</div>
+
+    <header class="header" id="header">
+        <div class="top-line" data-top-line="">
+            <div class="header_burger-big"></div>
+            <div class="offsetMenu">
+                <div class="col-md-23 header_margin-left">
+                    <div class="top-line_inner header_inner">
+                        
+
+<div class="row">
+    <div class="col-xl-4 col-md-6">
+        <div class="header_left pr-0">
+                <div class="header_menu" data-menu-show=""></div>
+            <a class="header_logo" href="/"></a>
+                <a class="header_search_btn d-flex d-md-none" href="#" data-search-form-show="" aria-label="Поиск по сайту"><div class="header_search_icon"></div></a>
+            <a class="d-flex d-md-none" href="#" data-tooltip="" data-tooltip-content="Версия для слабовидящих" data-tooltip-class="mobile-hide"><div class="header_visual-impaired_item"></div></a>
+        </div>
+    </div>
+    <div class="col-xl-17 col-md-13 offset-md-1 header_block">
+        <div class="d-none d-md-block">
+            <div class="header_right">
+                <div class="networks header_link header_networks"><a class="header_appeal-link" href="/contactBR/" data-tooltip="" data-tooltip-content="Обратиться в Банк России" data-tooltip-class="mobile-hide"></a></div>
+                <div class="networks header_networks header_visual-impaired header_visual-impaired_inner"><a href="#" data-tooltip="" data-tooltip-content="Версия для слабовидящих" data-tooltip-class="mobile-hide" aria-label="Версия для слабовидящих"><div class="header_visual-impaired_item"></div></a></div>
+                <div class="header_lang header_lang_inner header_networks">
+    <a href="/Localization/SwitchLanguage?url=%2Fcash_circulation%2F&amp;from=ru-RU&amp;to=en-CB"><!--noindex-->EN<!--/noindex--></a>
+</div>
+                    <div class="header_networks header_search header_search_inner">
+                        <a class="header_search_btn" href="#" data-search-form-show="" aria-label="Поиск по сайту"><div class="header_search_icon"></div><span aria-hidden="true">Поиск по сайту</span></a>
+                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="offsetMenu">
+            <div class="col-md-23 offset-md-1 header_margin-left">
+                <div class="header_inner">
+                    
+<div class="row">
+    <div class="col-xl-5 col-md-6">
+        <div class="header_left pr-0">
+            <div class="header_menu" data-menu-show=""></div>
+            <a class="header_logo" href="/"></a>
+            <a class="header_search_btn d-flex d-md-none" href="#" data-search-form-show="" aria-label="Поиск по сайту">
+                <div class="header_search_icon"></div>
+            </a>
+            <a class="d-flex d-md-none" href="#" data-tooltip data-tooltip-content="Версия для слабовидящих" data-tooltip-class="mobile-hide">
+                <div class="header_visual-impaired_item"></div>
+            </a>
+        </div>
+    </div>
+    <div class="col-xl-17 col-md-13 offset-md-1 header_block justify-content-end">
+        <div class="d-none d-md-block">
+            <div class="header_right">
+                <div class="networks header_link header_networks"><a class="header_appeal-link" href="/contactBR/" data-tooltip="" data-tooltip-content="Обратиться в Банк России" data-tooltip-class="mobile-hide"></a></div>
+                <div class="networks header_networks header_visual-impaired header_visual-impaired_inner">
+                    <a href="#" data-tooltip data-tooltip-content="Версия для слабовидящих" data-tooltip-class="mobile-hide" aria-label="Версия для слабовидящих">
+                        <div class="header_visual-impaired_item"></div>
+                    </a>
+                </div>
+                <div class="header_lang header_lang_inner header_networks">
+    <a href="/Localization/SwitchLanguage?url=%2Fcash_circulation%2F&amp;from=ru-RU&amp;to=en-CB"><!--noindex-->EN<!--/noindex--></a>
+</div>
+                <div class="header_networks header_search header_search_inner">
+                    <a class="header_search_btn" href="#" data-search-form-show="" aria-label="Поиск по сайту">
+                        <div class="header_search_icon"></div><span aria-hidden="true">Поиск по сайту</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <form action="/search/" method="get" class="search-form" data-search-form=""
+      data-api-url="/Content/SearchSuggest/Suggest"
+      data-api-top-url="">
+    <div class="offsetMenu">
+        <div class="col-md-23 offset-md-1">
+            <div class="search-form_inner">
+                <div class="search-form_title">Что вы хотите найти?<img class="search-form_title-close" src="/common/images/icons/menu-close-dark-grey.svg"></div>
+                <div class="search-form_content">
+                    <div class="search-form_block">
+                        <div class="search-form_icon"></div>
+                        <div class="search-form_field">
+                            <input name="text" type="text" autocomplete="off" placeholder="Начните писать" data-search-form-input="" />
+                        </div>
+                    </div>
+                    <div class="search-form_clear" data-search-form-clear-btn=""><img src="/common/images/icons/menu-close-gray.svg"></div>
+                    <div class="search-form_btn">
+                        <button class="b-btn _blue" data-search-form-btn="">Искать</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+
+<div class="menu_wrap" data-menu="" data-config="{&quot;catalogPath&quot;:[15551],&quot;url&quot;:&quot;/Catalog/SiteMap/GetWholeSiteHtml?blockId=59191&quot;}">
+    <div class="offsetMenu">
+        <div class="header_menu _close menu_close d-none d-md-block" data-menu-close=""></div>
+        <div class="header_inner top-line_inner d-block d-md-none">
+            <div class="row">
+                <div class="col-xl-5 col-md-9">
+                    <div class="header_left pr-0">
+                        <div class="header_menu _close" role="button" tabindex="0" aria-label="Закрыть меню" data-menu-close=""></div>
+                        <a class="header_logo" href="/"></a>
+                        <a class="header_search_btn" href="#" data-search-form-show="data-search-form-show" aria-label="Поиск по сайту"><div class="header_search_icon"></div></a>
+                        <a href="#" data-tooltip="data-tooltip" data-tooltip-content="Версия для слабовидящих" data-tooltip-class="mobile-hide"><div class="header_visual-impaired_item"></div></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="menu row" data-tabs="data-tabs">
+            <div class="menu_quick col-md-7">
+                <div role="tablist" class="menu_quick_tabs">
+    <a role="tab" id="menu_tab_Activity" aria-controls="menu_content_Activity" aria-selected="true" class="menu_tab _active" href="#" data-tabs-tab="Activity">Деятельность</a>
+    <a role="tab" id="menu_tab_FinancialMarkets" aria-controls="menu_content_FinancialMarkets" aria-selected="false" class="menu_tab" href="#" data-tabs-tab="FinancialMarkets">Финансовые рынки</a>
+    <a role="tab" id="menu_tab_Documents" aria-controls="menu_content_Documents" aria-selected="false" class="menu_tab" href="#" data-tabs-tab="Documents">Документы и данные</a>
+    <a role="tab" id="menu_tab_AboutBank" aria-controls="menu_content_AboutBank" aria-selected="false" class="menu_tab" href="#" data-tabs-tab="AboutBank">О Банке России</a>
+    <a role="tab" id="menu_tab_Services" aria-controls="menu_content_Services" aria-selected="false" class="menu_tab" href="#" data-tabs-tab="Services">Сервисы</a>
+</div>
+<div class="menu_quick_links">
+    <div class="inner_links"><a href="/support_measures/" title="Меры зашиты финансового рынка" style="color:red">Меры защиты финансового рынка</a>
+  </div>
+<div class="phones"><a class="menu_phone_val" href="tel:+74993003000">
+<div class="plus">+</div>7 499 300-30-00</a><a class="menu_phone_val" href="tel:88003003000">8 800 300-30-00</a><a class="menu_phone_val" href="tel:300">300</a><span>Бесплатно для звонков с мобильных телефонов</span></div>
+<div class="inner_links">
+  <a href="/news/" title="Новости">Новости</a>
+  <a href="/rbr/" title="Решения Банка России">Решения Банка России</a>
+  <a href="/contacts/" title="Контактная информация">Контактная информация</a>
+  <a href="/sitemap" title="Карта сайта">Карта сайта</a>
+  <a href="/about/" title="О сайте">О сайте</a>
+  </div>
+<div class="networks-circle">
+  <a class="networks-circle_item _vk" href="https://vk.com/cbr_official" title="ВКонтакте"></a>
+  <a class="networks-circle_item _yt" href="https://www.youtube.com/user/BankofRussia" title="Youtube"></a>
+  <a class="networks-circle_item _tg" href="https://telegram.me/centralbank_russia" title="Telegram"></a>
+  <a class="networks-circle_item _ydzen" href="https://zen.yandex.ru/id/622372d6a565892091994ea9" title="Яндекс Дзен"></a>
+  <a class="networks-circle_item _ok" href="https://ok.ru/group/68858679787580" title="Одноклассники"></a>
+  <a class="networks-circle_item _rt" href="https://rutube.ru/channel/23873201/" title="RUTUBE"></a>
+  <a class="networks-circle_item _max" href="https://max.ru/cbr_official" title="Макс"></a>
+</div>
+</div>
+            </div>
+            <div class="d-md-none link-above">
+                <div class="header_right">
+                    <div class="header_link"><a href="/contactBR/">Обратиться в&nbsp;Банк России</a></div>
+                    <div class="header_lang">
+            <div class="header_lang_item _active"><span><!--noindex-->RU<!--/noindex--></span></div>
+            <div class="header_lang_item"><a href="/Localization/SwitchLanguage?url=%2Fcash_circulation%2F&amp;from=ru-RU&amp;to=en-CB"><!--noindex-->EN<!--/noindex--></a></div>
+</div>
+                </div>
+<div class="header_right"><div class="header_link"><a href="/about_br/">О Банке России</a></div></div>
+<div class="header_right"><div class="header_link"><a href="/finorg/">Проверить участника финансового рынка</a></div></div>
+<div class="header_right"><div class="header_link"><a href="/PSystem/dr/">Цифровой рубль</a></div></div>
+<div class="header_right"><div class="header_link"><a href="/beware/">Осторожно: мошенники!</a></div></div>            </div>
+            <div class="menu_content_container col-md" data-cms-wholesite-placeholder="">
+            </div>
+        </div>
+    </div>
+</div>
+
+    <main id="content">
+        <div class="offsetMenu ">
+            <div class="container-fluid">
+                <div class="col-md-23 offset-md-1">
+                        <script type='application/ld+json'>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.cbr.ru/","name":"Главная страница"}},{"@type":"ListItem","position":2,"item":{"@id":"https://www.cbr.ru/cash_circulation/","name":"Наличное денежное обращение"}}]}</script>
+
+                    <!--index-->
+<h1><span class="referenceable">Наличное денежное обращение</span>
+</h1>
+                                        
+        <div class="page-nav">
+                <div class="row-fixed">
+                        <div class="page-nav_list">
+                            <ul class="without_dash without_indent">
+                                    <li class="page-nav_item"><a href="/cash_circulation/banknotes/5rub/"><!--noindex-->Банкноты<!--/noindex--></a></li>
+                                    <li class="page-nav_item"><a href="/cash_circulation/mb/"><!--noindex-->Модернизация банкнот<!--/noindex--></a></li>
+                                    <li class="page-nav_item"><a href="/cash_circulation/simvoly-dlya-banknot/"><!--noindex-->Выбор символов для банкнот<!--/noindex--></a></li>
+                                    <li class="page-nav_item"><a href="/cash_circulation/memorable_banknotes/"><!--noindex-->Памятные банкноты<!--/noindex--></a></li>
+                                    <li class="page-nav_item"><a href="/cash_circulation/coins/1k/"><!--noindex-->Монеты<!--/noindex--></a></li>
+                                    <li class="page-nav_item"><a href="/cash_circulation/memorable_coins/"><!--noindex-->Памятные и инвестиционные монеты<!--/noindex--></a></li>
+                            </ul>
+                        </div>
+                        <div class="page-nav_list">
+                            <ul class="without_dash without_indent">
+                                    <li class="page-nav_item"><a href="/cash_circulation/working_cash/"><!--noindex-->Организация работы с денежной наличностью<!--/noindex--></a></li>
+                                    <li class="page-nav_item"><a href="/cash_circulation/video/"><!--noindex-->Видеоматериалы<!--/noindex--></a></li>
+                                    <li class="page-nav_item"><a href="/cash_circulation/special_paint/"><!--noindex-->Специальные краски, предназначенные для предотвращения хищения банкнот Банка России при их перевозке и хранении в спецконтейнерах<!--/noindex--></a></li>
+                                    <li class="page-nav_item"><a href="/cash_circulation/mobilnoe-prilozhenie/"><!--noindex-->Мобильное приложение «Банкноты Банка России»<!--/noindex--></a></li>
+                            </ul>
+                        </div>
+                        <div class="page-nav_list">
+                            <ul class="without_dash without_indent">
+                                    <li class="page-nav_item"><a href="/cash_circulation/statistics/"><!--noindex-->Статистика<!--/noindex--></a></li>
+                                    <li class="page-nav_item"><a href="/cash_circulation/analitics/"><!--noindex-->Аналитика<!--/noindex--></a></li>
+                                    <li class="page-nav_item"><a href="/cash_circulation/normative_acts/"><!--noindex-->Правовые акты<!--/noindex--></a></li>
+                                    <li class="page-nav_item"><a href="/faq/ndo/"><!--noindex-->Вопросы и ответы<!--/noindex--></a></li>
+                                    <li class="page-nav_item"><a href="/cash_circulation/explain/"><!--noindex-->Разъяснения<!--/noindex--></a></li>
+                                    <li class="page-nav_item"><a href="/cash_circulation/news/"><!--noindex-->Новости<!--/noindex--></a></li>
+                            </ul>
+                        </div>
+                </div>
+                    </div>
+
+
+
+
+
+
+<style type='text/css'>
+/*<![CDATA[*/
+@import url("/f/r/banknotes-coins/banknotes-coins.css");
+@import url("/f/r/banknotes-coins/banknotes-memoriable.css");
+
+span.monetView  {
+cursor: pointer;
+}
+span.bnknoteSelect{
+  cursor: pointer;
+}
+/*]]*/
+</style><script type='text/javascript'>
+//<![CDATA[
+/**
+ * @author Roma Kosovichev (roma@roma.so)
+  * @mod  Piter Gavrinev
+ * @date 11/9/15
+ * @time 8:49 PM
+ */
+
+
+
+
+function MakeStructure(source) {
+	var ret_array= new Object();
+  var i=1;
+    source.map(function (k) {		
+    var catnum=k["Cat_number"];
+    if (ret_array[catnum]==undefined){    
+    var pobj= {id: i  }; 
+    var ratesObj=new Object();
+    ratesObj[k["dt"]]=k["Sell"];    
+    pobj.rates=ratesObj;
+    //ret_array[catnum] = pobj;
+   	 ret_array[catnum] = pobj;
+    	i++;
+    }else{     
+    ret_array[catnum].rates[k["dt"]]=k["Sell"]; 
+    }  
+  });  
+return  ret_array;
+}
+
+
+
+$(function() {
+
+  
+    $(".monetView").click(function () {
+            var monetid = $(this).data("id");
+                  document.location.href = "/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=" + monetid;
+        });
+  
+  $('.bnknoteSelect').click(function(e){
+	e.preventDefault();
+	var y=$(this).data('year');
+	var n=$(this).data('nominal');
+	var m=$(this).data('memorable');
+	document.location.href="/cash_circulation/"+(m?"memorable_":"")+"banknotes/"+n+"rub/?tab.current=y"+y;
+  });
+  
+    var graph = $('.widget').find('.cur'),
+        graphW = graph.width(),
+        graphH = graph.height();
+
+
+
+    window.Graph = {
+
+
+        initGraph: function (params) {
+		  
+		  
+            var t, tMouseCanvas, currency, from, allCurrency, currentCurrency;
+
+            var URL_CURRENCY = '/Queries/AjaxDataSource/16958',
+                INFO = '.graph_information',
+                DOWN_ = params.down || '#ea134c',
+                DOWN_BACK_ = params.back || '#fce8ed',
+                UP_ = params.up || '#38b385',
+                UP_BACK_ = params.back || '#def3eb',
+                CURSOR = 'cursor',
+                ACTIVE = 'active',
+                DATA = 'data-canvas',
+
+                MAIN_COLOR, MAIN_COLOR_BACK;
+
+            $.ajax({
+                url: URL_CURRENCY
+            }).done(function (data) {
+                allCurrency = MakeStructure(data);			
+                readAllCurrency();
+            });
+
+
+            var left, top;
+
+            var readAllCurrency = function () {
+                graph.each(function () {
+
+                    t = $(this);
+                    currency = t.data('cur');
+                    from = t.data('from');
+
+                    left = t.offset().left;
+                    top = t.offset().top;
+
+                    currentCurrency = allCurrency[currency];
+
+                    drawGraph(t, currentCurrency, from);
+
+                });
+            };
+
+            var ctx,
+                tMouseCanvasCtx,
+                information,
+                summ = 0,
+                wall = 2.9,
+                step = 18,
+                drawing = 0,
+                today = new Date(),
+                pointsArr, pointsDates, nextPoint,
+                zonesWithCurrency = [],
+                ArrayZonesWithCurrency = [],
+                ArrayAllCanvasStore = [];
+
+            var min, max, total, canvasCount = 0, lastPoint = 0;
+
+            today.setHours(0, 0, 0, 0);
+
+            var drawGraph = function (canvas, points, from) {
+
+                pointsArr = Object.keys(points.rates).map(function (k) {
+                    return points.rates[k]
+                });
+                pointsDates = Object.keys(points.rates);
+
+
+                min = Math.min.apply(null, pointsArr);
+                max = Math.max.apply(null, pointsArr);
+
+                total = pointsArr.length;
+                step = graphW / total;
+
+                for (var i = 0; i < total; i++) {
+                    summ = summ + pointsArr[i];
+                }
+
+                summ = summ / (total + 1);
+                ctx = canvas[0].getContext("2d");
+
+                information = canvas.siblings(INFO);
+                tMouseCanvas = canvas.siblings('canvas');
+                tMouseCanvasCtx = tMouseCanvas[0].getContext("2d");
+
+                if (ctx === 'undefined') {
+                    return
+                }
+
+                if (from != 0) {
+                    from = new Date(from);
+                    from.setHours(0, 0, 0, 0);
+                }
+
+                if (max - min > wall) {
+                    min = max - wall
+                } else if (min - max > wall) {
+                    max = min - wall
+                }
+
+                ctx.beginPath();
+
+                var coeffToCanvas = (max * graphH / min) + summ;
+
+                for (var i = 0; i < total; i++) {
+                    nextPoint = graphH - pointsArr[i] / (coeffToCanvas) * 10;
+
+                    nextPoint <= 1 ? nextPoint = 1 : '';
+                    nextPoint > graphH ? nextPoint = graphH - 3 : '';
+
+                    ctx.lineTo(drawing, nextPoint);
+
+                    zonesWithCurrency[i] = { 'x': drawing, 'y': nextPoint, 'cur': pointsArr[i], 'dats': pointsDates[i] };
+
+                    drawing = drawing + step;
+
+                    if (i === total - 2)
+                        lastPoint = nextPoint;
+                }
+
+                
+                ctx.lineWidth = 2;
+
+                if (pointsArr[total - 1] > pointsArr[total - 2]) {
+                    MAIN_COLOR = UP_;
+                    MAIN_COLOR_BACK = UP_BACK_;
+                    ctx.strokeStyle = MAIN_COLOR;
+                    ctx.fillStyle = MAIN_COLOR_BACK;
+                } else {
+                    MAIN_COLOR = DOWN_;
+                    MAIN_COLOR_BACK = DOWN_BACK_;
+                    ctx.strokeStyle = MAIN_COLOR;
+                    ctx.fillStyle = MAIN_COLOR_BACK;
+                }
+
+                ArrayZonesWithCurrency[canvasCount] = zonesWithCurrency;
+
+                ArrayAllCanvasStore[canvasCount] = {
+                    "id": canvasCount,
+                    "canvas": canvas,
+                    "canvasMouse": tMouseCanvas,
+                    "canvasMouseCtx": tMouseCanvasCtx,
+                    "leftPos": left,
+                    "topPos": top,
+                    "info": canvas.siblings(INFO),
+                    "color": MAIN_COLOR,
+                    "colorBack": MAIN_COLOR_BACK
+                };
+
+                ctx.stroke();
+                ctx.lineTo(drawing - step, graphH + wall);
+                ctx.lineTo(0, graphH + wall);
+                ctx.closePath();
+                ctx.fill();
+
+
+                ctx.beginPath();
+                ctx.arc(drawing-step, nextPoint, 2, 0, 2 * Math.PI, false);
+                ctx.fillStyle = nextPoint > lastPoint ? 'red' : 'green';
+             //   ctx.lineWidth = 5;
+            //    ctx.stroke();
+                ctx.fill();
+
+
+
+                tMouseCanvas.attr(DATA, canvasCount);
+
+                var id = 0;
+                ArrayAllCanvasStore[canvasCount].canvasMouse[0].addEventListener("mousemove", function (e) {
+                    id = this.getAttribute(DATA);
+
+                    var x = e.pageX - ArrayAllCanvasStore[id].leftPos,
+                        y = e.pageY - ArrayAllCanvasStore[id].topPos;
+
+                    detectLine(id, ArrayZonesWithCurrency[id], x, y);
+
+                });
+
+                tMouseCanvas[0].addEventListener("mouseleave", function () {
+                    id = this.getAttribute(DATA);
+
+                    currentCanvas = ArrayAllCanvasStore[id];
+
+                    currentCanvas.canvasMouseCtx.clearRect(0, 0, graphW, graphH);
+                    currentCanvas.canvasMouse.removeClass(CURSOR);
+                    currentCanvas.info.removeClass(ACTIVE);
+                });
+
+                drawing = 0;
+                canvasCount++;
+            };
+
+            var romb = 6, currentCanvas;
+
+            function detectLine(id, points, x, y) {
+
+                currentCanvas = ArrayAllCanvasStore[id];
+
+                for (var pt = 0; pt < points.length; pt++) {
+                    if ((Math.abs(points[pt].x - x) < romb ) && (Math.abs(points[pt].y - y) < romb )) {
+
+                        currentCanvas.canvasMouse.addClass(CURSOR);
+                        currentCanvas.info.addClass('active');
+                        currentCanvas.info.find('.rate').text(points[pt].cur);
+                        currentCanvas.info.find('.date').text(points[pt].dats);
+
+                        currentCanvas.canvasMouseCtx.beginPath();
+                        currentCanvas.canvasMouseCtx.arc(points[pt].x, points[pt].y, 2.5, 0, 2 * Math.PI, false);
+                        currentCanvas.canvasMouseCtx.fillStyle = currentCanvas.color;
+                        currentCanvas.canvasMouseCtx.fill();
+                        return true
+                    } else {
+                        currentCanvas.canvasMouseCtx.clearRect(0, 0, graphW, graphH);
+                        currentCanvas.canvasMouse.removeClass(CURSOR);
+                        currentCanvas.info.removeClass(ACTIVE);
+                    }
+                }
+
+                return false;
+            }
+
+        }
+    }
+
+});
+
+//]]
+</script>                    <div class="lead-text-bold"><p>Эмиссия наличных денег и&nbsp;организация их&nbsp;оборота&nbsp;&mdash; функция центральных банков, которая появилась раньше всех остальных. В&nbsp;соответствии со&nbsp;статьей 75&nbsp;Конституции Российской Федерации денежная единица Российской Федерации&nbsp;&mdash; рубль, а&nbsp;денежная эмиссия осуществляется исключительно Банком России.</p></div>                                            <div class="landing-text">
+                            <p>Согласно статье 30&nbsp;Федерального закона от&nbsp;10&nbsp;июля 2002 года &#8470;&nbsp;<nobr>86-ФЗ</nobr> &laquo;О&nbsp;Центральном банке Российской Федерации (Банке России)&raquo; банкноты и&nbsp;монеты являются безусловными обязательствами Банка России и&nbsp;обеспечиваются всеми его&nbsp;активами.</p>
+<p>Банкноты и&nbsp;монеты Банка России, сохранившие признаки платежеспособности, обязательны к&nbsp;приему для&nbsp;всех видов платежей, зачисления на&nbsp;счета, во&nbsp;вклады и&nbsp;для&nbsp;проведения переводов.</p><div class="incut  incut_border">
+<div class="incut_element">
+<div class="h1">22,8 трлн ₽</div>
+<div class="incut_text">Объем наличной денежной массы <br />на&nbsp;01.10.2026</div>
+</div>
+</div><p>Несмотря на&nbsp;бурный рост безналичных платежей, наличные &ndash; банкноты и&nbsp;монеты &ndash; остаются важной частью финансовой системы и&nbsp;важной частью национальной культуры и&nbsp;идентичности. Меры &nbsp;по&nbsp;обеспечению доступности наличных денег для&nbsp;граждан и&nbsp;бизнеса определены в &nbsp;<a href="/Content/Document/File/186059/onrndo_2026-2030.pdf" target="_blank" rel="noopener">Основных направлениях развития наличного денежного обращения на&nbsp;<nobr>2026-2030 годы</nobr></a>.</p>
+<p>Банк России выпускает памятные монеты, посвященные знаковым датам, российским деятелям науки, искусства и&nbsp;культуры, российским регионам и&nbsp;многим другим темам, а&nbsp;также памятные банкноты.</p>
+
+
+<div class="dropdown">
+<a aria-controls="DropDown_content" aria-expanded="false" class="dropdown_title referenceable" data-zone-code="/block102964/zone" id="a_102964" role="button" tabindex="0">Удельный вес отдельных банкнот в общем количестве (диаграмма)</a>
+
+    <div id="DropDown_content" role="region" aria-labelledby="a_102964" class="dropdown_content">
+
+
+    <div class="block-avoid">
+        <h3 class="h3"></h3>    <div data-cms-chart-container="" class="chart-container _doughnut"  id="GrafChart_ChartModel_chart"></div>
+        <div class="chart-comment ">по&#160;состоянию на&#160;01.10.2026</div>
+
+    </div>
+
+
+            <script>
+        //<![CDATA[
+        $(function () {
+            Highcharts.setOptions({
+                lang: {
+                    decimalPoint: ",",
+                    thousandsSep: " ",
+                },
+            });
+        })
+        //]]>
+            </script>
+    <script>
+//<![CDATA[
+    $(function () {
+        var chartId = "GrafChart_ChartModel_chart";
+        var $chart = $('#' + chartId);
+
+
+        var settings = {"chart":{"type":"pie","spacingBottom":5},"xAxis":{"type":"category","labels":{"style":{}},"categories":["5 руб.","10 руб.","50 руб.","100 руб.","200 руб.","500 руб.","1000 руб.","2000 руб.","5000 руб."],"title":{}},"yAxis":[],"legend":{"enabled":false},"title":{},"subtitle":{},"series":[{"type":"pie","colorByPoint":true,"dataLabels":{"enabled":true,"format":"{point.name}: {point.y:,.0f}{series.options.units}"},"tooltip":{"pointFormat":"<div class=\"chart-tooltip-line\">\r\n<div class=\"chart-tooltip-dot\" style=\"color:{point.color}\">●</div>\r\n<div class=\"chart-tooltip-series\">{point.name}: </div>\r\n<div class=\"chart-tooltip-value\">{point.y:,.0f}{series.options.units}</div>\r\n</div>"},"data":[{"name":"5 руб.","y":6.0,"color":"#0088cc"},{"name":"10 руб.","y":10.0,"color":"#004d99"},{"name":"50 руб.","y":7.0,"color":"#01CAF2"},{"name":"100 руб.","y":16.0,"color":"#FFB31A"},{"name":"200 руб.","y":1.0,"color":"#FFD585"},{"name":"500 руб.","y":5.0,"color":"#ED1A34"},{"name":"1000 руб.","y":12.0,"color":"#FF7373"},{"name":"2000 руб.","y":3.0,"color":"#5B42A6"},{"name":"5000 руб.","y":40.0,"color":"#998AE6"}],"id":"s0","name":"","units":"%"}],"tooltip":{"enabled":false},"plotOptions":{
+pie: {
+    innerSize: '55%',
+    showInLegend: true,
+}
+},"responsive":
+{
+rules: [
+{
+    condition: {
+        maxWidth: 927
+    },
+    chartOptions: {
+        legend: {
+            x: -7,
+            useHTML: true,
+            align: 'left',
+            verticalAlign: 'bottom',
+            layout: 'horizontal',
+            width: '100%',
+        }
+    }
+},
+]}};
+        var patch = $chart.data('highchartsPatch');
+        settings = typeof (patch) === 'function' ? (patch(settings) || settings) : $.extend(true, settings, patch);
+
+        $chart.trigger('cms:loadHighchart', [settings]);
+
+
+        var chart = Highcharts.chart(chartId, settings);
+
+        
+
+            app.chartLegendDataHighlighter(chartId, chart);
+
+                    app.chartsPrint(chart);
+                })
+//]]>
+    </script>
+
+
+
+    </div>
+</div>
+
+
+
+<div class="dropdown">
+<a aria-controls="DropDown2_content" aria-expanded="false" class="dropdown_title referenceable" data-zone-code="/block102965/zone" id="a_102965" role="button" tabindex="0">Удельный вес отдельных монет в общем количестве (диаграмма)</a>
+
+    <div id="DropDown2_content" role="region" aria-labelledby="a_102965" class="dropdown_content">
+
+
+    <div class="block-avoid">
+        <h3 class="h3"></h3>    <div data-cms-chart-container="" class="chart-container _doughnut"  id="GrafChart2_ChartModel_chart"></div>
+        <div class="chart-comment ">по&#160;состоянию на&#160;01.10.2026</div>
+
+    </div>
+
+
+    <script>
+//<![CDATA[
+    $(function () {
+        var chartId = "GrafChart2_ChartModel_chart";
+        var $chart = $('#' + chartId);
+
+
+        var settings = {"chart":{"type":"pie","spacingBottom":5},"xAxis":{"type":"category","labels":{"style":{}},"categories":["1 коп.","5 коп.","10 коп.","50 коп.","1 руб.","2 руб.","5 руб.","10 руб."],"title":{}},"yAxis":[],"legend":{"enabled":false},"title":{},"subtitle":{},"series":[{"type":"pie","colorByPoint":true,"dataLabels":{"enabled":true,"format":"{point.name}: {point.y:,.0f}{series.options.units}"},"tooltip":{"pointFormat":"<div class=\"chart-tooltip-line\">\r\n<div class=\"chart-tooltip-dot\" style=\"color:{point.color}\">●</div>\r\n<div class=\"chart-tooltip-series\">{point.name}: </div>\r\n<div class=\"chart-tooltip-value\">{point.y:,.0f}{series.options.units}</div>\r\n</div>"},"data":[{"name":"1 коп.","y":10.0,"color":"#0088cc"},{"name":"5 коп.","y":8.0,"color":"#004d99"},{"name":"10 коп.","y":34.0,"color":"#01CAF2"},{"name":"50 коп.","y":10.0,"color":"#FFB31A"},{"name":"1 руб.","y":15.0,"color":"#FFD585"},{"name":"2 руб.","y":7.0,"color":"#ED1A34"},{"name":"5 руб.","y":5.0,"color":"#FF7373"},{"name":"10 руб.","y":11.0,"color":"#5B42A6"}],"id":"s0","name":"","units":"%"}],"tooltip":{"headerFormat":"<div class=\"chart-tooltip-header\">{series.name}</div>","pointFormat":"<div class=\"chart-tooltip-line\">\r\n<div class=\"chart-tooltip-dot\" style=\"color:{point.color}\">●</div>\r\n<div class=\"chart-tooltip-series\">{point.name}: </div>\r\n<div class=\"chart-tooltip-value\">{point.y:,.f}{series.options.units}</div>\r\n</div>"},"plotOptions":{
+pie: {
+    innerSize: '55%',
+    showInLegend: true,
+}
+},"responsive":
+{
+rules: [
+{
+    condition: {
+        maxWidth: 927
+    },
+    chartOptions: {
+        legend: {
+            x: -7,
+            useHTML: true,
+            align: 'left',
+            verticalAlign: 'bottom',
+            layout: 'horizontal',
+            width: '100%',
+        }
+    }
+},
+]}};
+        var patch = $chart.data('highchartsPatch');
+        settings = typeof (patch) === 'function' ? (patch(settings) || settings) : $.extend(true, settings, patch);
+
+        $chart.trigger('cms:loadHighchart', [settings]);
+
+
+        var chart = Highcharts.chart(chartId, settings);
+
+        
+
+            app.chartLegendDataHighlighter(chartId, chart);
+
+                    app.chartsPrint(chart);
+                })
+//]]>
+    </script>
+
+
+
+    </div>
+</div>
+
+                        </div>
+                                        <div class="title-container"><div class="block-title"><h2><span class="referenceable" id="a_83733">Банкноты</span></h2></div><div class="banknotes block-part">
+<div class="row">
+<div class="col-md-7">
+<div class="banknotes-5 banknotes_item"><span class="bnknoteSelect" data-year="1997" data-nominal="5"><img src="/StaticHtml/File/83736/5.jpg" /></span>
+<div class="banknotes_info">
+<div class="banknotes_nominal">5&nbsp;<span class="rubl">₽</span></div>
+<div class="banknotes_years">
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="1997" data-nominal="5">1997</a></div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-7 offset-md-1">
+<div class="banknotes-10 banknotes_item"><span class="bnknoteSelect" data-year="2004" data-nominal="10"><img src="/StaticHtml/File/83736/10.jpg" /></span>
+<div class="banknotes_info">
+<div class="banknotes_nominal">10&nbsp;<span class="rubl">₽</span></div>
+<div class="banknotes_years">
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="1997" data-nominal="10">1997</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2001" data-nominal="10">2001</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2004" data-nominal="10">2004</a></div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-7 offset-md-1">
+<div class="banknotes-50 banknotes_item"><span class="bnknoteSelect" data-year="2004" data-nominal="50"><img src="/StaticHtml/File/83736/50.jpg" /></span>
+<div class="banknotes_info">
+<div class="banknotes_nominal">50&nbsp;<span class="rubl">₽</span></div>
+<div class="banknotes_years">
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="1997" data-nominal="50">1997</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2001" data-nominal="50">2001</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2004" data-nominal="50">2004</a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-7">
+<div class="banknotes-100 banknotes_item"><span class="bnknoteSelect" data-year="2022" data-nominal="100"><img src="/StaticHtml/File/83736/100.jpg" /></span>
+<div class="banknotes_info">
+<div class="banknotes_nominal">100&nbsp;<span class="rubl">₽</span></div>
+<div class="banknotes_years">
+<div class="banknotes_year" data-toggle-popup>
+<div class="banknotes_rest_title" data-toggle-popup-class-btn>Ещё</div>
+<div class="banknotes_rest_items" data-toggle-content>
+	<a class="banknotes_rest_item bnknoteSelect" href="#" data-year="1997" data-nominal="100">1997</a>
+	<a class="banknotes_rest_item bnknoteSelect" href="#" data-year="2001" data-nominal="100">2001</a>
+<a class="banknotes_rest_item bnknoteSelect" href="#" data-year="2004" data-nominal="100">2004</a>
+</div>
+</div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-memorable="true" data-year="2014" data-nominal="100">2014</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-memorable="true" data-year="2015" data-nominal="100">2015</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-memorable="true" data-year="2018" data-nominal="100">2018</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2022" data-nominal="100">2022</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2026" data-nominal="100">2026</a></div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-7 offset-md-1">
+<div class="banknotes-200 banknotes_item"><span class="bnknoteSelect" data-year="2017" data-nominal="200"><img src="/StaticHtml/File/83736/200.jpg" /></span>
+<div class="banknotes_info">
+<div class="banknotes_nominal">200&nbsp;<span class="rubl">₽</span></div>
+<div class="banknotes_years">
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2017" data-nominal="200">2017</a></div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-7 offset-md-1">
+<div class="banknotes-500 banknotes_item"><span class="bnknoteSelect" data-year="2010" data-nominal="500"><img src="/StaticHtml/File/83736/500.jpg" /></span>
+<div class="banknotes_info">
+<div class="banknotes_nominal">500&nbsp;<span class="rubl">₽</span></div>
+<div class="banknotes_years">
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="1997" data-nominal="500">1997</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2001" data-nominal="500">2001</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2004" data-nominal="500">2004</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2010" data-nominal="500">2010</a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-7">
+<div class="banknotes-1000 banknotes_item"><span class="bnknoteSelect" data-year="2025" data-nominal="1000"><img src="/StaticHtml/File/83736/1000_25.jpg" /></span>
+<div class="banknotes_info">
+<div class="banknotes_nominal">1000&nbsp;<span class="rubl">₽</span></div>
+<div class="banknotes_years">
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="1997" data-nominal="1000">1997</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2004" data-nominal="1000">2004</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2010" data-nominal="1000">2010</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2025" data-nominal="1000">2025</a></div>
+
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-7 offset-md-1">
+<div class="banknotes-2000 banknotes_item"><span class="bnknoteSelect" data-year="2017" data-nominal="2000"><img src="/StaticHtml/File/83736/2000.jpg" /></span>
+<div class="banknotes_info">
+<div class="banknotes_nominal">2000&nbsp;<span class="rubl">₽</span></div>
+<div class="banknotes_years">
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2017" data-nominal="2000">2017</a></div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-7 offset-md-1">
+<div class="banknotes-5000 banknotes_item"><span class="bnknoteSelect" data-year="2023" data-nominal="5000"><img src="/StaticHtml/File/83736/5000_23.jpg" /></span>
+<div class="banknotes_info">
+<div class="banknotes_nominal">5000&nbsp;<span class="rubl">₽</span></div>
+<div class="banknotes_years">
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="1997" data-nominal="5000">1997</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2010" data-nominal="5000">2010</a></div>
+<div class="banknotes_year"><a class="bnknoteSelect" href="#" data-year="2023" data-nominal="5000">2023</a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></div><div class="title-container"><div class="block-title"><h2><span class="referenceable" id="a_83737">Монеты</span></h2></div><div class="coins block-part">
+<a class="coins_item kop-1" href="/cash_circulation/coins/1k/"><div class="coins_item_image"><img src="/StaticHtml/File/83738/1k.png" alt="1 копейка"></div> <div class="coins_item_title">1&nbsp;копейка</div></a>
+<a class="coins_item kop-5" href="/cash_circulation/coins/5k/"><div class="coins_item_image"><img src="/StaticHtml/File/83738/5k.png" alt="5 копеек"></div> <div class="coins_item_title">5&nbsp;копеек</div></a>
+<a class="coins_item kop-10" href="/cash_circulation/coins/10k/"><div class="coins_item_image"><img src="/StaticHtml/File/83738/10k.png" alt="10 копеек"></div> <div class="coins_item_title">10&nbsp;копеек</div></a>
+<a class="coins_item kop-50" href="/cash_circulation/coins/50k/"><div class="coins_item_image"><img src="/StaticHtml/File/83738/50k.png" alt="50 копеек"></div> <div class="coins_item_title">50&nbsp;копеек</div></a>
+<a class="coins_item rub-1" href="/cash_circulation/coins/1rub/"><div class="coins_item_image"><img src="/StaticHtml/File/83738/1R.png" alt="1 рубль"></div> <div class="coins_item_title">1&nbsp;<span class="rubl">₽</span></div></a>
+<a class="coins_item rub-2" href="/cash_circulation/coins/2rub/"><div class="coins_item_image"><img src="/StaticHtml/File/83738/2R.png" alt="2 рубля"></div> <div class="coins_item_title">2&nbsp;<span class="rubl">₽</span></div></a>
+<a class="coins_item rub-5" href="/cash_circulation/coins/5rub/"><div class="coins_item_image"><img src="/StaticHtml/File/83738/5R.png" alt="5 рублей"></div> <div class="coins_item_title">5&nbsp;<span class="rubl">₽</span></div></a>
+<a class="coins_item rub-10" href="/cash_circulation/coins/10rub/"><div class="coins_item_image"><img src="/StaticHtml/File/83738/10R.png" alt="10 рублей"></div> <div class="coins_item_title">10&nbsp;<span class="rubl">₽</span></div></a>
+</div></div><div class="materials memorable-coins">
+  <div class="block-title _with-dash materials_top">
+    <h2 class="h3 materials_title">Новые памятные монеты</h2>
+    <div class="materials_nav">
+      <div class="materials_nav_btn _prev"></div>
+      <div class="materials_nav_btn _next"></div>
+    </div>
+  </div>
+  <div class="materials_items">
+    <div class="swiper-container materials_gall">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="memorable-coin">
+            <div class="memorable-coin_images">
+              <div class="memorable-coin_image monetView" data-id="5111-0548"><img src="/legacy/PhotoStore/img/5111-0548.jpg" alt="Фигурное катание"></div>
+              <div class="memorable-coin_image monetView" data-id="5111-0548"><img src="/legacy/PhotoStore/img/5111-0548r.jpg" alt="Фигурное катание"></div>
+            </div>
+            <div class="memorable-coin_bottom">
+              <div class="memorable-coin_date">07 декабря 2026</div>
+              <div class="memorable-coin_text">5111-0548</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><div class="lead-text">Банк России 11&nbsp;декабря 2013 года утвердил графическое обозначение рубля (символ рубля) в&nbsp;виде прописной буквы &laquo;Р&raquo;&nbsp;кириллического алфавита, дополненной в&nbsp;нижней части горизонтальной чертой.</div><div class="ruble block-part">
+	<div class="ruble_main row">
+		<div class="ruble_image col-md-3 offset-md-1">
+ <img alt="Символ рубля" src="/StaticHtml/File/83729/ruble.svg">
+		</div>
+		<div class="ruble_text col-md-15 offset-md-2">
+		
+			<p>
+				 За&nbsp;такое начертание символа рубля ранее высказались более&nbsp;61% участников общественного обсуждения, проведенного на&nbsp;сайте Центрального Банка Российской Федерации.
+			</p>
+		</div>
+	</div>
+	<div class="ruble_download">
+		<div class="ruble_download_formats">
+			 Скачать символ рубля:
+			<div class="export_formats">
+ <a class="export_format" href="/StaticHtml/File/83729/ruble_svg.zip">SVG</a><a class="export_format" href="/StaticHtml/File/83729/ruble_eps.zip">EPS</a><a class="export_format" href="/StaticHtml/File/83729/ruble_png.zip">PNG</a>
+			</div>
+		</div>
+		<div class="ruble_download_buffer">
+ <a class="ruble_download_buffer_link" href="#">Скопировать в&nbsp;буфер</a>
+			<div class="ruble_symbol">
+				 ₽
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="banner">
+<div class="banner_image" style="background-image:url(/StaticHtml/File/83730/cash-banner.jpg)"></div>
+<div class="banner_title">Мобильное приложение<br>&laquo;Банкноты Банка России&raquo;</div>
+<div class="banner_text">Содержит информацию о&nbsp;всех банкнотах Банка России, выпущенных<br>в&nbsp;обращение с&nbsp;1997&nbsp;года, и&nbsp;защитных признаках на&nbsp;них</div>
+<div class="banner_btn"><a class="btn _large _black" href="/cash_circulation/mobilnoe-prilozhenie/">Подробнее</a></div>
+</div>
+    <div class="materials">
+        <div class="block-title _with-dash materials_top">
+            <h2 class="h3 materials_title"><span class="referenceable" id="a_83731">Полезная информация</span></h2>
+            <div class="materials_nav">
+                <div class="materials_nav_btn _prev"></div>
+                <div class="materials_nav_btn _next"></div>
+            </div>
+        </div>
+        <div class="materials_items">
+            <div class="swiper-container materials_gall">
+                <div class="swiper-wrapper">
+                        <div class="swiper-slide ">
+                            <a class="material-external" href="https://rutube.ru/video/8b858877ac9ae4ed52dd8ba39f3b2bfc/">
+                                <div>
+                                    <div class="material_img" style="background-image: url(&quot;/Content/Gallery/Image/83731?itemId=4300&quot;)">
+                                    </div>
+                                    <div class="material_title" data-line-cutter="8">Презентация модернизированной 100-рублевой банкноты</div>
+                                </div>
+                                <div class="material_source" data-line-cutter="2">rutube.ru</div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide ">
+                            <a class="material-external" href="https://fincult.info/news/kak-proverit-podlinnost-deneg-s-pomoshchyu-smartfona/">
+                                <div>
+                                    <div class="material_img" style="background-image: url(&quot;/Content/Gallery/Image/83731?itemId=2692&quot;)">
+                                    </div>
+                                    <div class="material_title" data-line-cutter="8">Как проверить подлинность денег</div>
+                                </div>
+                                <div class="material_source" data-line-cutter="2">fincult.info</div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide ">
+                            <a class="material-external" href="https://fincult.info/article/chto-delat-s-povrezhdennimi-dengami/">
+                                <div>
+                                    <div class="material_img" style="background-image: url(&quot;/Content/Gallery/Image/83731?itemId=2693&quot;)">
+                                    </div>
+                                    <div class="material_title" data-line-cutter="8">Что делать с поврежденными деньгами</div>
+                                </div>
+                                <div class="material_source" data-line-cutter="2">fincult.info</div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide ">
+                            <a class="material-external" href="https://fincult.info/article/kupyury-200-i-2000-rubley-priznaki-podlinnosti/">
+                                <div>
+                                    <div class="material_img" style="background-image: url(&quot;/Content/Gallery/Image/83731?itemId=2694&quot;)">
+                                    </div>
+                                    <div class="material_title" data-line-cutter="8">Купюры 200 и 2000 рублей: признаки подлинности</div>
+                                </div>
+                                <div class="material_source" data-line-cutter="2">fincult.info</div>
+                            </a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="title-container">
+            <div class="block-title _with-dash _link-arr">
+<h2 class="h3"><span class="referenceable" id="a_95059"><a href="/cash_circulation/news">Новое в разделе</a></span>
+</h2>
+    </div>
+
+    <div class="previews">
+        
+
+
+    <div class="previews_day" >
+        <div class="row">
+            <div class="col-md-3">
+                <div class="previews_day-date"> 4 декабря</div>
+            </div>
+            <div class="col-md-19 offset-md-1">
+                    <div class="previews_item">
+                        <div class="row">
+                            <div class="col-md-1">
+                                <div class="previews_item-time">10:17</div>
+                            </div>
+                            <div class="col-md-17 offset-md-1">
+                                <div class="previews_item-title"><a href="/press/pr/?file=639319727784436789COINS.htm">Фигурное катание: красота, застывшая в&#160;металле</a></div>
+                                
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+    <div class="previews_day" >
+        <div class="row">
+            <div class="col-md-3">
+                <div class="previews_day-date"> 27 ноября</div>
+            </div>
+            <div class="col-md-19 offset-md-1">
+                    <div class="previews_item">
+                        <div class="row">
+                            <div class="col-md-1">
+                                <div class="previews_item-time">11:00</div>
+                            </div>
+                            <div class="col-md-17 offset-md-1">
+                                <div class="previews_item-title"><a href="/press/pr/?file=639313148827986550COINS.htm">Футбольные клубы, за&#160;которые болеют поколения</a></div>
+                                
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+    <div class="previews_day" >
+        <div class="row">
+            <div class="col-md-3">
+                <div class="previews_day-date"> 26 ноября</div>
+            </div>
+            <div class="col-md-19 offset-md-1">
+                    <div class="previews_item">
+                        <div class="row">
+                            <div class="col-md-1">
+                                <div class="previews_item-time">11:27</div>
+                            </div>
+                            <div class="col-md-17 offset-md-1">
+                                <div class="previews_item-title"><a href="/press/pr/?file=639312811918035078COINS.htm">Энергетик: новая монета серии &#171;Человек труда&#187;</a></div>
+                                
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+    </div>
+
+
+<div class="responsible-unit">
+<div class="responsible-unit_text">Ответственное структурное подразделение: <a href="/about_br/bankstructute/dndo/">Департамент наличного денежного обращения</a>
+</div>
+</div>
+                    
+                    <!--/index-->
+
+    <div class="page-info">
+        <!--noindex-->
+        
+
+
+<div class="page-info_helpful"
+     data-page-feedback=""
+     data-feedback-url="/Content/PageInfo/RegisterFeedback">
+    <!--noindex-->
+    <div class="helpful" data-helpful="">
+        Страница была полезной?
+        <div class="helpful_btns">
+            <button class="helpful_btn _yes" data-helpful-btn="yes"><i class="helpful_icon"></i><span>Да</span></button>
+            <button class="helpful_btn _no" data-helpful-btn="no"><i class="helpful_icon"></i><span>Нет</span></button>
+        </div>
+    </div>
+    <!--/noindex-->
+</div>
+
+            <div class="page-info_last-update">Последнее обновление страницы: 04.12.2026</div>
+        <!--/noindex-->
+    </div>
+                </div>
+            </div>
+    </main>
+
+    <footer class="footer" id="footer">
+    <div class="offsetMenu footer_margin-left">
+        <div class="footer_main">
+            <div class="col-md-23 col-xl-22 offset-md-1 offset-xl-2 footer-size">
+                <div class="footer_top">
+                    <a class="footer_logo" href="/"></a>
+                    <div class="footer_up gotoUp">
+                        <div class="footer_up_title">Наверх</div>
+                        <div class="footer_up_icon"></div>
+                    </div>
+                </div>
+                
+<div class="footer_contacts">
+<div class="footer_address">107016, Москва, ул. Неглинная, д.&nbsp;12, к. В, Банк
+России</div>
+<div class="footer_phones">
+<div class="footer_phone"><a class="footer_phone_val" href="tel:300">300</a><span>(круглосуточно, бесплатно для&nbsp;звонков с&nbsp;мобильных телефонов)</span></div>
+<div class="footer_phone"><a class="footer_phone_val" href="tel:88003003000">8&nbsp;800 300-30-00</a><span>(круглосуточно, бесплатно для&nbsp;звонков из&nbsp;регионов России)</span></div>
+<div class="footer_phone"><a class="footer_phone_val" href="tel:+74993003000">+7&nbsp;499 300-30-00</a><span>(круглосуточно, в&nbsp;соответствии с&nbsp;тарифами вашего оператора)</span></div>
+
+</div>
+</div>
+<div class="footer_main_block">
+<div class="footer_left-menu">
+<div class="footer_left-menu_item"><a href="/lk_uio/">Личный кабинет участника информационного обмена</a></div>
+<div class="footer_left-menu_item"><a href="/about_br/irp/">Отношения с&nbsp;инвесторами</a></div>
+<div class="footer_left-menu_item"><a href="/rbr/list_inside/">Перечень инсайдерской информации Банка России</a></div>
+<div class="footer_left-menu_item"><a href="/analytics/na_vr/">Официальное опубликование нормативных актов Банка России</a></div>
+<div class="footer_left-menu_item"><a href="/project_na/">Проекты нормативных актов Банка России</a></div>
+<div class="footer_left-menu_item"><a href="/other/holidays/">Перечень нерабочих праздничных дней и&nbsp;перенесенных выходных дней</a></div>
+</div>
+<div class="networks-circle footer_networks">
+<a class="networks-circle_item _vk" href="https://vk.com/cbr_official"></a>
+<a class="networks-circle_item _yt" href="https://www.youtube.com/user/BankofRussia"></a>
+<a class="networks-circle_item _tg" href="https://telegram.me/centralbank_russia" title="Telegram"></a>
+<a class="networks-circle_item _ydzen" href="https://dzen.ru/cbr" title="Яндекс Дзен"></a>
+<a class="networks-circle_item _ok" href="https://ok.ru/group/68858679787580" title="Одноклассники"></a>
+<a class="networks-circle_item _rt" href="https://rutube.ru/channel/23873201/" title="RUTUBE"></a>
+<a class="networks-circle_item _max" href="https://max.ru/cbr_official" title="Макс"></a>
+</div>
+</div>
+<div class="footer_menu">
+<div class="footer_menu_items">
+<div class="footer_menu_item"><a href="/about/">О&nbsp;сайте</a></div>
+<div class="footer_menu_item"><a href="/contacts/">Контакты</a></div>
+<div class="footer_menu_item"><a href="/about_br/anticor/">Противодействие коррупции</a></div>
+<div class="footer_menu_item"><a href="/development/">Технические ресурсы</a></div>
+</div>
+<a class="footer_menu_item _visually-impaired" href="#" title="Версия для слабовидящих">
+	<div class="footer_visually-impaired-icon"></div>
+	<div><span class="visually-impaired-on">Версия для&nbsp;слабовидящих</span><span class="visually-impaired-off">Обычная версия</span></div>
+</a>
+</div>
+
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <div class="col-md-23 col-xl-23 offset-md-1 offset-xl-2 row footer_bottom-container">
+                <div class="footer_bottom_text col-md-11 col-xl-11">&#169; Банк России, 2000–2026.</div>
+<div class="footer_bottom_aic col-md-12 col-xl-11">Дизайн сайта — <a href="https://aic.ru" target="_blank"><img src="/common/images/icons/aic-logo.svg" /></a></div>
+
+            </div>
+        </div>
+    </div>
+</footer>
+
+    
+    
+
+        <div class="popup-cookies" data-popup-cookies>
+            <div class="popup-cookies_title">
+                На сайте Банка России используются файлы cookie
+            </div>
+            <div class="popup-cookies_subtitle">
+                Оставаясь на <a href="/">www.cbr.ru</a>, вы принимаете
+                <a href='/user_agreement/'>пользовательское соглашение</a>
+            </div>
+            <button class="btn _medium _blue " data-popup-cookies-btn>
+                Подтвердить
+            </button>
+        </div>
+
+    
+<!--[if IE 9]><script>$('body').addClass('ie9')</script><![endif]-->
+<script src="/Modules/Content/Scripts/PageInfo.js?v=v3116962712" type="text/javascript"></script>
+    <script type="text/javascript">
+        $(function () {
+            Content_PageInfo.init($('[data-page-feedback]'));
+        });
+    </script>
+
+
+
+</body>
+</html>

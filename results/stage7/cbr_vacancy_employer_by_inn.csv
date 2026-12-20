@@ -1,0 +1,8 @@
+﻿source,id,employer,inn,organization,registry_url,match_method
+trud,653d7a4c-c2ab-11f1-9dff-97d306130813,БАНК ВТБ (ПАО),7702070139,Банк ВТБ (ПАО),https://www.cbr.ru/finorg/foinfo/?ogrn=1027739609391,exact_inn
+trud,ca319318-f299-11f0-a027-0dd543315e5a,БАНК ВТБ (ПАО),7702070139,Банк ВТБ (ПАО),https://www.cbr.ru/finorg/foinfo/?ogrn=1027739609391,exact_inn
+trud,1151d878-4253-11ef-9cce-cb26dff57dd7,"ПАО СКБ ПРИМОРЬЯ ""ПРИМСОЦБАНК""",2539013067,"ПАО СКБ Приморья ""Примсоцбанк""",https://www.cbr.ru/finorg/foinfo/?ogrn=1022500001061,exact_inn
+trud,96cf7d79-b652-11f1-b9fd-bbcf99b669df,ПАО СБЕРБАНК,7707083893,ПАО Сбербанк,https://www.cbr.ru/finorg/foinfo/?ogrn=1027700132195,exact_inn
+trud,71d16ce0-d182-11f1-9d45-47ce8fe2ee50,"ПАО СКБ ПРИМОРЬЯ ""ПРИМСОЦБАНК""",2539013067,"ПАО СКБ Приморья ""Примсоцбанк""",https://www.cbr.ru/finorg/foinfo/?ogrn=1022500001061,exact_inn
+trud,c46a458c-dce0-11f1-8196-9d08fa13defb,ДАЛЬНЕВОСТОЧНЫЙ БАНК ПАО СБЕРБАНК,7707083893,ПАО Сбербанк,https://www.cbr.ru/finorg/foinfo/?ogrn=1027700132195,exact_inn
+trud,af7dd38c-dce0-11f1-8196-9d08fa13defb,ДАЛЬНЕВОСТОЧНЫЙ БАНК ПАО СБЕРБАНК,7707083893,ПАО Сбербанк,https://www.cbr.ru/finorg/foinfo/?ogrn=1027700132195,exact_inn

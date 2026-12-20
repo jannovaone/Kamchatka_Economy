@@ -1,0 +1,38 @@
+{
+  "input": "far-eastern-fed-district-261207.osm.pbf",
+  "snapshot_utc": "2026-12-07T21:21:35Z",
+  "objects": 2958,
+  "duplicate_export_keys": 0,
+  "valid_object_geometries": 2958,
+  "representative_points_inside_region": 2958,
+  "valid_boundary_geometries_excluding_region": 46,
+  "municipalities_used": 14,
+  "source_geometry_errors": 3,
+  "objects_without_category": 0,
+  "objects_named": 1905,
+  "objects_with_address": 414,
+  "objects_municipality_status": {
+    "unique": 2867,
+    "unassigned": 91
+  },
+  "objects_without_unique_municipality_share": 0.030764029749830966,
+  "vacancies_by_source_coordinate_status": {
+    "superjob": {
+      "invalid_coordinates": 21,
+      "outside_region": 3,
+      "unique": 16
+    },
+    "trud": {
+      "invalid_coordinates": 16,
+      "outside_region": 1,
+      "unique": 2640
+    }
+  },
+  "vacancies_with_unique_assignment_after_worksite_filter": 2558,
+  "duplicate_candidate_decisions": {
+    "review_name_brand_or_address": 9,
+    "retained_different_names": 5,
+    "review_geometry_and_name": 3,
+    "retained_atms_may_be_distinct": 1
+  }
+}

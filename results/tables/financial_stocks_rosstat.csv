@@ -1,0 +1,55 @@
+﻿region,indicator,dimension,year,value,unit,raw_value,table,pdf_page,printed_page,column,source,value_status,as_of
+Камчатский край,credit_organizations_start,,2011,4.0,ед.,4,20.9,946,945,1,Region_Pokaz_2025.pdf,observed,2011-01-01
+Камчатский край,credit_organizations_start,,2016,3.0,ед.,3,20.9,946,945,2,Region_Pokaz_2025.pdf,observed,2016-01-01
+Камчатский край,credit_organizations_start,,2021,1.0,ед.,1,20.9,946,945,3,Region_Pokaz_2025.pdf,observed,2021-01-01
+Камчатский край,credit_organizations_start,,2023,1.0,ед.,1,20.9,946,945,4,Region_Pokaz_2025.pdf,observed,2023-01-01
+Камчатский край,credit_organizations_start,,2024,1.0,ед.,1,20.9,946,945,5,Region_Pokaz_2025.pdf,observed,2024-01-01
+Камчатский край,credit_organizations_start,,2025,1.0,ед.,1,20.9,946,945,6,Region_Pokaz_2025.pdf,observed,2025-01-01
+Камчатский край,bank_branches_start,,2011,13.0,ед.,13,20.9,948,947,1,Region_Pokaz_2025.pdf,observed,2011-01-01
+Камчатский край,bank_branches_start,,2016,7.0,ед.,7,20.9,948,947,2,Region_Pokaz_2025.pdf,observed,2016-01-01
+Камчатский край,bank_branches_start,,2021,2.0,ед.,2,20.9,948,947,3,Region_Pokaz_2025.pdf,observed,2021-01-01
+Камчатский край,bank_branches_start,,2023,2.0,ед.,2,20.9,948,947,4,Region_Pokaz_2025.pdf,observed,2023-01-01
+Камчатский край,bank_branches_start,,2024,2.0,ед.,2,20.9,948,947,5,Region_Pokaz_2025.pdf,observed,2024-01-01
+Камчатский край,bank_branches_start,,2025,2.0,ед.,2,20.9,948,947,6,Region_Pokaz_2025.pdf,observed,2025-01-01
+Камчатский край,corporate_rub_debt_start,,2011,16699.0,млн руб.,16 699,20.14,962,961,1,Region_Pokaz_2025.pdf,observed,2011-01-01
+Камчатский край,corporate_rub_debt_start,,2016,24951.0,млн руб.,24 951,20.14,962,961,2,Region_Pokaz_2025.pdf,observed,2016-01-01
+Камчатский край,corporate_rub_debt_start,,2021,49426.0,млн руб.,49 426,20.14,962,961,3,Region_Pokaz_2025.pdf,observed,2021-01-01
+Камчатский край,corporate_rub_debt_start,,2023,86380.0,млн руб.,86 380,20.14,962,961,4,Region_Pokaz_2025.pdf,observed,2023-01-01
+Камчатский край,corporate_rub_debt_start,,2024,158010.0,млн руб.,158 010,20.14,962,961,5,Region_Pokaz_2025.pdf,observed,2024-01-01
+Камчатский край,corporate_rub_debt_start,,2025,163604.0,млн руб.,163 604,20.14,962,961,6,Region_Pokaz_2025.pdf,observed,2025-01-01
+Камчатский край,deposits_rub_total_start,,2011,26678.0,млн руб.,26 678,20.10,951,950,1,Region_Pokaz_2025.pdf,observed,2011-01-01
+Камчатский край,deposits_rub_corporate_start,,2011,2172.0,млн руб.,2 172,20.10,951,950,2,Region_Pokaz_2025.pdf,observed,2011-01-01
+Камчатский край,deposits_rub_household_start,,2011,24506.0,млн руб.,24 506,20.10,951,950,3,Region_Pokaz_2025.pdf,observed,2011-01-01
+Камчатский край,deposits_rub_total_start,,2016,56049.0,млн руб.,56 049,20.10,951,950,4,Region_Pokaz_2025.pdf,observed,2016-01-01
+Камчатский край,deposits_rub_corporate_start,,2016,3957.0,млн руб.,3 957,20.10,951,950,5,Region_Pokaz_2025.pdf,observed,2016-01-01
+Камчатский край,deposits_rub_household_start,,2016,52092.0,млн руб.,52 092,20.10,951,950,6,Region_Pokaz_2025.pdf,observed,2016-01-01
+Камчатский край,deposits_rub_total_start,,2021,91879.0,млн руб.,91 879,20.10,951,950,7,Region_Pokaz_2025.pdf,observed,2021-01-01
+Камчатский край,deposits_rub_corporate_start,,2021,8069.0,млн руб.,8 069,20.10,951,950,8,Region_Pokaz_2025.pdf,observed,2021-01-01
+Камчатский край,deposits_rub_household_start,,2021,83810.0,млн руб.,83 810,20.10,951,950,9,Region_Pokaz_2025.pdf,observed,2021-01-01
+Камчатский край,deposits_rub_total_start,,2023,116431.0,млн руб.,116 431,20.10,952,951,1,Region_Pokaz_2025.pdf,observed,2023-01-01
+Камчатский край,deposits_rub_corporate_start,,2023,17424.0,млн руб.,17 424,20.10,952,951,2,Region_Pokaz_2025.pdf,observed,2023-01-01
+Камчатский край,deposits_rub_household_start,,2023,99007.0,млн руб.,99 007,20.10,952,951,3,Region_Pokaz_2025.pdf,observed,2023-01-01
+Камчатский край,deposits_rub_total_start,,2024,136313.0,млн руб.,136 313,20.10,952,951,4,Region_Pokaz_2025.pdf,observed,2024-01-01
+Камчатский край,deposits_rub_corporate_start,,2024,20953.0,млн руб.,20 953,20.10,952,951,5,Region_Pokaz_2025.pdf,observed,2024-01-01
+Камчатский край,deposits_rub_household_start,,2024,115360.0,млн руб.,115 360,20.10,952,951,6,Region_Pokaz_2025.pdf,observed,2024-01-01
+Камчатский край,deposits_rub_total_start,,2025,156516.0,млн руб.,156 516,20.10,952,951,7,Region_Pokaz_2025.pdf,observed,2025-01-01
+Камчатский край,deposits_rub_corporate_start,,2025,23734.0,млн руб.,23 734,20.10,952,951,8,Region_Pokaz_2025.pdf,observed,2025-01-01
+Камчатский край,deposits_rub_household_start,,2025,132782.0,млн руб.,132 782,20.10,952,951,9,Region_Pokaz_2025.pdf,observed,2025-01-01
+Камчатский край,household_rub_debt_start,,2011,8120.0,млн руб.,8 120,20.16,969,968,1,Region_Pokaz_2025.pdf,observed,2011-01-01
+Камчатский край,housing_rub_debt_start,,2011,2126.0,млн руб.,2 126,20.16,969,968,2,Region_Pokaz_2025.pdf,observed,2011-01-01
+Камчатский край,mortgage_rub_debt_start,,2011,1771.0,млн руб.,1 771,20.16,969,968,3,Region_Pokaz_2025.pdf,observed,2011-01-01
+Камчатский край,household_rub_debt_start,,2016,29372.0,млн руб.,29 372,20.16,969,968,4,Region_Pokaz_2025.pdf,observed,2016-01-01
+Камчатский край,housing_rub_debt_start,,2016,10312.0,млн руб.,10 312,20.16,969,968,5,Region_Pokaz_2025.pdf,observed,2016-01-01
+Камчатский край,mortgage_rub_debt_start,,2016,10189.0,млн руб.,10 189,20.16,969,968,6,Region_Pokaz_2025.pdf,observed,2016-01-01
+Камчатский край,household_rub_debt_start,,2021,58855.0,млн руб.,58 855,20.16,969,968,7,Region_Pokaz_2025.pdf,observed,2021-01-01
+Камчатский край,housing_rub_debt_start,,2021,23911.0,млн руб.,23 911,20.16,969,968,8,Region_Pokaz_2025.pdf,observed,2021-01-01
+Камчатский край,mortgage_rub_debt_start,,2021,23871.0,млн руб.,23 871,20.16,969,968,9,Region_Pokaz_2025.pdf,observed,2021-01-01
+Камчатский край,household_rub_debt_start,,2023,80271.0,млн руб.,80 271,20.16,970,969,1,Region_Pokaz_2025.pdf,observed,2023-01-01
+Камчатский край,housing_rub_debt_start,,2023,38201.0,млн руб.,38 201,20.16,970,969,2,Region_Pokaz_2025.pdf,observed,2023-01-01
+Камчатский край,mortgage_rub_debt_start,,2023,38183.0,млн руб.,38 183,20.16,970,969,3,Region_Pokaz_2025.pdf,observed,2023-01-01
+Камчатский край,household_rub_debt_start,,2024,94700.0,млн руб.,94 700,20.16,970,969,4,Region_Pokaz_2025.pdf,observed,2024-01-01
+Камчатский край,housing_rub_debt_start,,2024,47502.0,млн руб.,47 502,20.16,970,969,5,Region_Pokaz_2025.pdf,observed,2024-01-01
+Камчатский край,mortgage_rub_debt_start,,2024,47490.0,млн руб.,47 490,20.16,970,969,6,Region_Pokaz_2025.pdf,observed,2024-01-01
+Камчатский край,household_rub_debt_start,,2025,97394.0,млн руб.,97 394,20.16,970,969,7,Region_Pokaz_2025.pdf,observed,2025-01-01
+Камчатский край,housing_rub_debt_start,,2025,49963.0,млн руб.,49 963,20.16,970,969,8,Region_Pokaz_2025.pdf,observed,2025-01-01
+Камчатский край,mortgage_rub_debt_start,,2025,49954.0,млн руб.,49 954,20.16,970,969,9,Region_Pokaz_2025.pdf,observed,2025-01-01

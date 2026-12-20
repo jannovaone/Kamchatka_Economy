@@ -1,0 +1,14 @@
+﻿sector_header,gva_share_pct,gva_cell,gva_sheet,gva_url,year,dimension,sector,employment_share_pct,employment_pdf_page,employment_table,difference_pp,relative_gva_per_worker
+С/Х,22.5,C83,Структура ВРП,https://www.cbr.ru/vfs/regions/profile/fulldata_wrp.xlsx,2024,agriculture_forestry_fishing,"Сельское и лесное хозяйство, рыболовство",12.3,131,3.6,10.2,1.8292682926829267
+ДОБЫЧА,12.1,D83,Структура ВРП,https://www.cbr.ru/vfs/regions/profile/fulldata_wrp.xlsx,2024,mining,Добыча,2.4,131,3.6,9.7,5.041666666666667
+ОБРАБ-КА,4.0,E83,Структура ВРП,https://www.cbr.ru/vfs/regions/profile/fulldata_wrp.xlsx,2024,manufacturing,Обрабатывающие производства,6.4,131,3.6,-2.4000000000000004,0.625
+ОБЕСП. ЭЛ/ЭН,2.5,F83,Структура ВРП,https://www.cbr.ru/vfs/regions/profile/fulldata_wrp.xlsx,2024,electricity_gas,Энергоснабжение,4.9,131,3.6,-2.4000000000000004,0.5102040816326531
+ВОДОСНАБЖ.,0.9,G83,Структура ВРП,https://www.cbr.ru/vfs/regions/profile/fulldata_wrp.xlsx,2024,water_waste,Водоснабжение и отходы,1.3,131,3.6,-0.4,0.6923076923076923
+СТРОИТ-ВО,4.5,H83,Структура ВРП,https://www.cbr.ru/vfs/regions/profile/fulldata_wrp.xlsx,2024,construction,Строительство,6.7,131,3.6,-2.2,0.6716417910447761
+ТОРГОВЛЯ,6.0,I83,Структура ВРП,https://www.cbr.ru/vfs/regions/profile/fulldata_wrp.xlsx,2024,trade,Торговля,13.3,131,3.6,-7.300000000000001,0.45112781954887216
+ТРАНСПОРТ. И ХРАН.,4.2,J83,Структура ВРП,https://www.cbr.ru/vfs/regions/profile/fulldata_wrp.xlsx,2024,transport_storage,Транспорт и хранение,6.3,132,3.6,-2.0999999999999996,0.6666666666666667
+ГОСТИН. И ОБЩЕПИТ,1.0,K83,Структура ВРП,https://www.cbr.ru/vfs/regions/profile/fulldata_wrp.xlsx,2024,hospitality,Гостиницы и общепит,2.2,132,3.6,-1.2000000000000002,0.45454545454545453
+ИТ и СВЯЗЬ,1.2,L83,Структура ВРП,https://www.cbr.ru/vfs/regions/profile/fulldata_wrp.xlsx,2024,information_communication,ИТ и связь,1.3,132,3.6,-0.10000000000000009,0.923076923076923
+НЕДВИЖ. ИМУЩ.,5.5,N83,Структура ВРП,https://www.cbr.ru/vfs/regions/profile/fulldata_wrp.xlsx,2024,real_estate,Недвижимость,2.3,132,3.6,3.2,2.3913043478260874
+ОБРАЗ-Е,5.3,R83,Структура ВРП,https://www.cbr.ru/vfs/regions/profile/fulldata_wrp.xlsx,2024,education,Образование,9.8,132,3.6,-4.500000000000001,0.5408163265306122
+ЗДРАВООХР.,5.0,S83,Структура ВРП,https://www.cbr.ru/vfs/regions/profile/fulldata_wrp.xlsx,2024,health_social,Здравоохранение и соцуслуги,7.5,132,3.6,-2.5,0.6666666666666666

@@ -1,0 +1,138 @@
+﻿region,indicator,dimension,year,value,unit,raw_value,table,pdf_page,printed_page,column,source,value_status
+Камчатский край,population_end,,2010,321.7,тыс. человек,"321,7",2.1,47,46,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,population_end,,2015,306.8,тыс. человек,"306,8",2.1,47,46,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,population_end,,2020,293.3,тыс. человек,"293,3",2.1,47,46,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,population_end,,2022,288.7,тыс. человек,"288,7",2.1,47,46,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,population_end,,2023,288.9,тыс. человек,"288,9",2.1,47,46,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,migration_rate,,2010,-41.0,на 10000 человек,-41,2.19,95,94,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,migration_rate,,2015,-114.0,на 10000 человек,-114,2.19,95,94,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,migration_rate,,2020,-81.0,на 10000 человек,-81,2.19,95,94,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,migration_rate,,2022,-102.0,на 10000 человек,-102,2.19,95,94,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,migration_rate,,2023,24.0,на 10000 человек,24,2.19,95,94,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,labor_force,,2022,165.9,тыс. человек,"165,9",3.1,118,117,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,labor_force,,2023,167.2,тыс. человек,"167,2",3.1,118,117,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,labor_force,,2024,168.0,тыс. человек,"168,0",3.1,118,117,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,employment_avg,,2010,169.5,тыс. человек,"169,5",3.3,122,121,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,employment_avg,,2015,177.1,тыс. человек,"177,1",3.3,122,121,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,employment_avg,,2020,168.3,тыс. человек,"168,3",3.3,122,121,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,employment_avg,,2022,157.6,тыс. человек,"157,6",3.3,122,121,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,employment_avg,,2023,161.4,тыс. человек,"161,4",3.3,122,121,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,employment_avg,,2024,159.7,тыс. человек,"159,7",3.3,122,121,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,unemployment_rate,,2022,2.9,%,"2,9",3.21,166,165,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,unemployment_rate,,2023,2.1,%,"2,1",3.21,166,165,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,unemployment_rate,,2024,2.0,%,"2,0",3.21,166,165,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,registered_unemployed_load,,2010,1.3,человек на вакансию,"1,3",3.26,176,175,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,registered_unemployed_load,,2015,0.6,человек на вакансию,"0,6",3.26,176,175,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,registered_unemployed_load,,2020,0.4,человек на вакансию,"0,4",3.26,176,175,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,registered_unemployed_load,,2022,0.4,человек на вакансию,"0,4",3.26,176,175,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,registered_unemployed_load,,2023,0.3,человек на вакансию,"0,3",3.26,176,175,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,registered_unemployed_load,,2024,0.2,человек на вакансию,"0,2",3.26,176,175,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,income_monthly_pc,,2010,27010.0,руб.,27 010,4.4,190,189,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,income_monthly_pc,,2015,43985.0,руб.,43 985,4.4,190,189,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,income_monthly_pc,,2020,58674.0,руб.,58 674,4.4,190,189,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,income_monthly_pc,,2022,77505.0,руб.,77 505,4.4,190,189,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,income_monthly_pc,,2023,87054.0,руб.,87 054,4.4,190,189,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,income_monthly_pc,,2024,96478.0,руб.,96 478,4.4,190,189,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp,,2010,103123.2,млн руб.,"103 123,2",9.1,434,433,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp,,2015,175404.8,млн руб.,"175 404,8",9.1,434,433,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp,,2020,296429.4,млн руб.,"296 429,4",9.1,434,433,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp,,2022,357461.7,млн руб.,"357 461,7",9.1,434,433,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp,,2023,440147.3,млн руб.,"440 147,3",9.1,434,433,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp_pc,,2010,319849.2,руб.,"319 849,2",9.2,436,435,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp_pc,,2015,568960.5,руб.,"568 960,5",9.2,436,435,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp_pc,,2020,1005493.0,руб.,"1 005 493,0",9.2,436,435,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp_pc,,2022,1229861.6,руб.,"1 229 861,6",9.2,436,435,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp_pc,,2023,1523849.9,руб.,"1 523 849,9",9.2,436,435,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp_volume_index,,2010,99.5,% к предыдущему году,"99,5",9.3,438,437,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp_volume_index,,2015,101.9,% к предыдущему году,"101,9",9.3,438,437,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp_volume_index,,2020,99.8,% к предыдущему году,"99,8",9.3,438,437,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp_volume_index,,2022,91.3,% к предыдущему году,"91,3",9.3,438,437,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,grp_volume_index,,2023,112.0,% к предыдущему году,"112,0",9.3,438,437,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,investment,,2010,32615.0,млн руб.,32 615,10.1,452,451,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,investment,,2015,22850.0,млн руб.,22 850,10.1,452,451,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,investment,,2020,58395.0,млн руб.,58 395,10.1,452,451,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,investment,,2022,94668.0,млн руб.,94 668,10.1,452,451,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,investment,,2023,135940.0,млн руб.,135 940,10.1,452,451,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,investment,,2024,104324.0,млн руб.,104 324,10.1,452,451,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_catch,,2016,1124769.0,тонн,1 124 769,14.41,692,691,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_catch,,2022,1457056.0,тонн,1 457 056,14.41,692,691,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_catch,,2023,1864229.0,тонн,1 864 229,14.41,692,691,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,fish_catch,,2024,1518516.0,тонн,1 518 516,14.41,692,691,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,construction,,2010,16825.9,млн руб.,"16 825,9",15.1,696,695,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,construction,,2015,17306.4,млн руб.,"17 306,4",15.1,696,695,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,construction,,2020,24033.1,млн руб.,"24 033,1",15.1,696,695,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,construction,,2022,42101.7,млн руб.,"42 101,7",15.1,696,695,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,construction,,2023,36870.9,млн руб.,"36 870,9",15.1,696,695,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,construction,,2024,42580.0,млн руб.,"42 580,0",15.1,696,695,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,retail,,2010,33640.0,млн руб.,33 640,16.1,733,732,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,retail,,2015,50432.0,млн руб.,50 432,16.1,733,732,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,retail,,2020,63203.0,млн руб.,63 203,16.1,733,732,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,retail,,2022,86784.0,млн руб.,86 784,16.1,733,732,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,retail,,2023,101193.0,млн руб.,101 193,16.1,733,732,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,retail,,2024,121376.0,млн руб.,121 376,16.1,733,732,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,retail_volume_index,,2010,103.1,% к предыдущему году,"103,1",16.2,735,734,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,retail_volume_index,,2015,95.3,% к предыдущему году,"95,3",16.2,735,734,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,retail_volume_index,,2020,98.8,% к предыдущему году,"98,8",16.2,735,734,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,retail_volume_index,,2022,100.9,% к предыдущему году,"100,9",16.2,735,734,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,retail_volume_index,,2023,107.8,% к предыдущему году,"107,8",16.2,735,734,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,retail_volume_index,,2024,110.9,% к предыдущему году,"110,9",16.2,735,734,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,paid_services,,2010,16646.0,млн руб.,16 646,16.18,768,767,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,paid_services,,2015,27067.0,млн руб.,27 067,16.18,768,767,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,paid_services,,2020,29180.0,млн руб.,29 180,16.18,768,767,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,paid_services,,2022,31603.0,млн руб.,31 603,16.18,768,767,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,paid_services,,2023,33405.0,млн руб.,33 405,16.18,768,767,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,paid_services,,2024,36240.0,млн руб.,36 240,16.18,768,767,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,services_volume_index,,2010,99.8,% к предыдущему году,"99,8",16.19,770,769,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,services_volume_index,,2015,95.1,% к предыдущему году,"95,1",16.19,770,769,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,services_volume_index,,2020,90.1,% к предыдущему году,"90,1",16.19,770,769,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,services_volume_index,,2022,98.3,% к предыдущему году,"98,3",16.19,770,769,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,services_volume_index,,2023,101.4,% к предыдущему году,"101,4",16.19,770,769,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,services_volume_index,,2024,100.2,% к предыдущему году,"100,2",16.19,770,769,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,corporate_rub_debt_start,,2011,16699.0,млн руб.,16 699,20.14,962,961,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,corporate_rub_debt_start,,2016,24951.0,млн руб.,24 951,20.14,962,961,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,corporate_rub_debt_start,,2021,49426.0,млн руб.,49 426,20.14,962,961,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,corporate_rub_debt_start,,2023,86380.0,млн руб.,86 380,20.14,962,961,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,corporate_rub_debt_start,,2024,158010.0,млн руб.,158 010,20.14,962,961,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,corporate_rub_debt_start,,2025,163604.0,млн руб.,163 604,20.14,962,961,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,cpi,,2010,110.2,% к декабрю предыдущего года,"110,2",21.1,998,997,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,cpi,,2015,112.6,% к декабрю предыдущего года,"112,6",21.1,998,997,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,cpi,,2020,103.3,% к декабрю предыдущего года,"103,3",21.1,998,997,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,cpi,,2022,112.2,% к декабрю предыдущего года,"112,2",21.1,998,997,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,cpi,,2023,107.8,% к декабрю предыдущего года,"107,8",21.1,998,997,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,cpi,,2024,110.3,% к декабрю предыдущего года,"110,3",21.1,998,997,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,deposits_rub_corporate_start,,2011,2172.0,млн руб.,2 172,20.10,951,950,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,deposits_rub_household_start,,2011,24506.0,млн руб.,24 506,20.10,951,950,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,deposits_rub_corporate_start,,2016,3957.0,млн руб.,3 957,20.10,951,950,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,deposits_rub_household_start,,2016,52092.0,млн руб.,52 092,20.10,951,950,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,deposits_rub_corporate_start,,2021,8069.0,млн руб.,8 069,20.10,951,950,8,Region_Pokaz_2025.pdf,observed
+Камчатский край,deposits_rub_household_start,,2021,83810.0,млн руб.,83 810,20.10,951,950,9,Region_Pokaz_2025.pdf,observed
+Камчатский край,deposits_rub_corporate_start,,2023,17424.0,млн руб.,17 424,20.10,952,951,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,deposits_rub_household_start,,2023,99007.0,млн руб.,99 007,20.10,952,951,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,deposits_rub_corporate_start,,2024,20953.0,млн руб.,20 953,20.10,952,951,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,deposits_rub_household_start,,2024,115360.0,млн руб.,115 360,20.10,952,951,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,deposits_rub_corporate_start,,2025,23734.0,млн руб.,23 734,20.10,952,951,8,Region_Pokaz_2025.pdf,observed
+Камчатский край,deposits_rub_household_start,,2025,132782.0,млн руб.,132 782,20.10,952,951,9,Region_Pokaz_2025.pdf,observed
+Камчатский край,household_rub_debt_start,,2011,8120.0,млн руб.,8 120,20.16,969,968,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,mortgage_rub_debt_start,,2011,1771.0,млн руб.,1 771,20.16,969,968,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,household_rub_debt_start,,2016,29372.0,млн руб.,29 372,20.16,969,968,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,mortgage_rub_debt_start,,2016,10189.0,млн руб.,10 189,20.16,969,968,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,household_rub_debt_start,,2021,58855.0,млн руб.,58 855,20.16,969,968,7,Region_Pokaz_2025.pdf,observed
+Камчатский край,mortgage_rub_debt_start,,2021,23871.0,млн руб.,23 871,20.16,969,968,9,Region_Pokaz_2025.pdf,observed
+Камчатский край,household_rub_debt_start,,2023,80271.0,млн руб.,80 271,20.16,970,969,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,mortgage_rub_debt_start,,2023,38183.0,млн руб.,38 183,20.16,970,969,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,household_rub_debt_start,,2024,94700.0,млн руб.,94 700,20.16,970,969,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,mortgage_rub_debt_start,,2024,47490.0,млн руб.,47 490,20.16,970,969,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,household_rub_debt_start,,2025,97394.0,млн руб.,97 394,20.16,970,969,7,Region_Pokaz_2025.pdf,observed
+Камчатский край,mortgage_rub_debt_start,,2025,49954.0,млн руб.,49 954,20.16,970,969,9,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_count,,2010,54.0,ед.,54,7.8,402,401,1,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_count,,2015,70.0,ед.,70,7.8,402,401,2,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_count,,2020,100.0,ед.,100,7.8,402,401,3,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_count,,2022,113.0,ед.,113,7.8,402,401,4,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_count,,2023,111.0,ед.,111,7.8,402,401,5,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_count,,2024,126.0,ед.,126,7.8,402,401,6,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_guests,,2010,105.0,тыс. человек,105,7.8,402,401,7,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_guests,,2015,133.0,тыс. человек,133,7.8,402,401,8,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_guests,,2020,117.0,тыс. человек,117,7.8,402,401,9,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_guests,,2022,180.0,тыс. человек,180,7.8,402,401,10,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_guests,,2023,228.0,тыс. человек,228,7.8,402,401,11,Region_Pokaz_2025.pdf,observed
+Камчатский край,accommodation_guests,,2024,291.0,тыс. человек,291,7.8,402,401,12,Region_Pokaz_2025.pdf,observed

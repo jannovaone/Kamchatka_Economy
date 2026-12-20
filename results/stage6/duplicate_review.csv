@@ -1,0 +1,19 @@
+﻿left_type,left_id,right_type,right_id,category,subcategory,left_name,right_name,distance_m,geometry_intersects,evidence,decision
+way,240723615,way,240723616,education,college,ПТУ №8 (Корпус 2),ПТУ №8 (Корпус 1),25.71,False,address,retained_different_names
+relation,2986548,way,1196553084,education,school,МБОУ Раздольненская Средняя школа имени В. Н. Ролдугина,МБОУ Раздольненская Средняя школа имени В. Н. Ролдугина,31.15,True,name,review_geometry_and_name
+way,260432114,way,260432115,education,school,Школа искусств,Школа искусств,32.45,True,name,review_geometry_and_name
+node,2187050672,node,2187050675,finance,atm,,,23.44,False,brand,retained_atms_may_be_distinct
+node,5044148831,node,5044170403,food,restaurant,Daikon,Kamchatka Ramen,34.51,False,address,retained_different_names
+node,6043258487,node,6043258786,health,hospital,Поликлиника,Пункт скорой помощи,7.18,False,address,retained_different_names
+way,123169060,way,123169070,health,hospital,Амбулатория,Терапия,46.92,False,address,retained_different_names
+way,123169060,way,123169076,health,hospital,Амбулатория,Инфекционное отделение,33.24,False,address,retained_different_names
+node,4382967490,node,5459239562,retail,convenience,Виола,Виола,4.31,False,name,review_name_brand_or_address
+way,104306522,way,104306541,retail,mall,Шамса,Шамса,133.26,True,name,review_geometry_and_name
+node,4846971633,node,4846974265,retail,supermarket,Мини-маркет Вятич,,5.55,False,address,review_name_brand_or_address
+node,9962751717,node,11840422558,tourism,camp_site,Толбачик,Толбачик,28.45,False,name,review_name_brand_or_address
+node,9962751717,node,11840422559,tourism,camp_site,Толбачик,Толбачик,43.54,False,name,review_name_brand_or_address
+node,11840422558,node,11840422559,tourism,camp_site,Толбачик,Толбачик,15.24,False,name,review_name_brand_or_address
+node,11840422558,node,11840422560,tourism,camp_site,Толбачик,Толбачик,36.88,False,name,review_name_brand_or_address
+node,11840422559,node,11840422560,tourism,camp_site,Толбачик,Толбачик,21.72,False,name,review_name_brand_or_address
+node,14180189501,node,14188845901,tourism,hotel,Командор,Командор,6.58,False,name|address,review_name_brand_or_address
+node,13961166446,node,13961166447,tourism,information,Северо-Западное лежбище,Северо-Западное лежбище,6.19,False,name,review_name_brand_or_address

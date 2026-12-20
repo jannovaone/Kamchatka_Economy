@@ -1,0 +1,17 @@
+{
+  "regions": 1,
+  "municipalities": 14,
+  "settlements": 174,
+  "economic_objects": 2784,
+  "organizations": 607,
+  "vacancies": 2697,
+  "categories": 44,
+  "indicators": 500,
+  "sources": 6,
+  "vacancy_organization_links": 2657,
+  "vacancy_object_candidates": 46,
+  "bank_object_candidates": 72,
+  "accommodation_registry": 190,
+  "accommodation_object_candidates": 3,
+  "credit_organizations": 12
+}

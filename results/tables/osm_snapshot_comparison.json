@@ -1,0 +1,54 @@
+{
+  "geofabrik_url": "https://download.geofabrik.de/russia/far-eastern-fed-district-261207.osm.pbf",
+  "geofabrik_md5_verified": "82349cb5b0b22025a6ba6ccbdcdd5380",
+  "geofabrik_audit": {
+    "input": "far-eastern-fed-district-261207.osm.pbf",
+    "source": null,
+    "sha256": "f1109010d63b6e82d06678f71991b1135aa229eede40af35bd1ebb8ab102ccf5",
+    "snapshot_utc": "2026-12-07T21:21:35Z",
+    "region_bounds": [
+      155.2152426,
+      50.6856373,
+      174.5188093,
+      64.9386341
+    ],
+    "municipal_candidates": 14,
+    "exported": 2958,
+    "categories": {
+      "settlement": 174,
+      "food": 257,
+      "health": 208,
+      "retail": 569,
+      "education": 240,
+      "finance": 139,
+      "energy": 137,
+      "tourism": 452,
+      "services": 72,
+      "transport": 133,
+      "industry": 63,
+      "industrial_land": 410,
+      "logistics": 104
+    },
+    "municipality_coverage": {
+      "unique": 2867,
+      "missing": 91
+    },
+    "events": {
+      "nodes_seen": 67309880,
+      "outside_or_empty": 63924,
+      "municipality_unique": 4264,
+      "municipality_missing": 92,
+      "ways_seen": 3115164,
+      "areas_seen": 2048102,
+      "area_geometry_error": 3
+    }
+  },
+  "geo2day_count": 2958,
+  "geofabrik_count": 2958,
+  "both": 2958,
+  "only_geo2day": 0,
+  "only_geofabrik": 0,
+  "category_changes_among_shared": 0,
+  "municipality_changes_among_shared": 0,
+  "coordinate_changes_among_shared": 2
+}
